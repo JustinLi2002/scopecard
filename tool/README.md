@@ -40,7 +40,7 @@ For query-level benchmarks the units are queries: topics for TREC, source papers
 ## Use
 
 ```bash
-pip install "git+https://github.com/JustinLi2002/scopecard@v0.1.0#subdirectory=tool"
+pip install "git+https://github.com/JustinLi2002/scopecard@v0.2.0#subdirectory=tool"
 # or, inside a clone of the repository: pip install -e tool
 scopecard kg-wordnet --release WN18RR/ --wordnet WordNet-3.0/dict --name WN18RR --out card.json --md card.md
 scopecard kg-triples --release YAGO3-10/ --universe yagoFacts.ttl --format yago-ttl --name YAGO3-10 \

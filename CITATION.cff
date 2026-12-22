@@ -7,7 +7,7 @@ authors:
   - family-names: "Li"
     given-names: "Justin"
     affiliation: "Center for Biomedical Informatics & Genomics, Tulane University School of Medicine, Tulane University"
-version: "0.1.0"
+version: "0.2.0"
 license:
   - MIT
   - CC-BY-4.0
@@ -20,3 +20,15 @@ keywords:
   - link prediction
   - recommendation
   - information retrieval
+preferred-citation:
+  type: generic
+  title: "Same Winner, Different Margins"
+  authors:
+    - family-names: "Li"
+      given-names: "Justin"
+      affiliation: "Tulane University"
+    - family-names: "Zhao"
+      given-names: "Fenglin"
+      affiliation: "College of Computing, Georgia Institute of Technology"
+  version: "2"
+  url: "https://arxiv.org/abs/2611.36400"

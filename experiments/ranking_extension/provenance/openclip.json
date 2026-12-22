@@ -1,0 +1,15 @@
+{
+  "repo": "laion/CLIP-ViT-L-14-laion2B-s32B-b82K",
+  "rev": "1627032197142fbe2a7cfec626f4ced3ae60d07a",
+  "files": {
+    "config.json": "87365c921bc820d4ecd6ddcc1df0259f1aabca0a17b0442352e2784287248209",
+    "merges.txt": "f1cd414c2d113a28b296afc0fd66ae854c0e0c34d5de373a2f5b7f62e0c02344",
+    "model.safetensors": "0fce40ac684817a17ab8aa6014f0a933f602effa13a41c2618b6716667974e09",
+    "open_clip_config.json": "de8f2f846f38ccb247b9648512c31ea79b51fde6a623a8d5e85d96cfe10d943a",
+    "preprocessor_config.json": "054951d7d3ae207cfed0d3c93c563d2a4cb1fb375051792f5c45e3865aad5e14",
+    "special_tokens_map.json": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf",
+    "tokenizer.json": "b556ac8c99757ffb677208af34bc8c6721572114111a6e0aaf5fa69ff0b8d842",
+    "tokenizer_config.json": "e19f34ef773563fb695f96cfcae1e4c7b112ab6ad532f6962061df5242d924f0",
+    "vocab.json": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+  }
+}

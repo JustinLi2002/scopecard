@@ -1,0 +1,50 @@
+{
+ "class_numbers_sha256": "2de658e39bbb97448500a8c7cd6327b925dc916bfd973daa8af3c67943325d38",
+ "code_sha256": {
+  "analyze_gowalla.py": "ad0c19694f43ed6ab661386bed5479c0407054f73906ca47ad6d834736bf5a02",
+  "analyze_gowalla_local.py": "e3c6b84cce012e0bad6fc9bda074df0a5d2458869c00af13c3d06815cf242bf5",
+  "count_gowalla_local.py": "0f91dd6310e80676048e77ef7a5bbdfebc201be9d2198637eae82031221a7d83",
+  "gowalla_common.py": "40f6f5d8f643ac40d4a0682773377d67e32df4f88608596b64f7c7c916b17bf7"
+ },
+ "comparisons_that_differ_from_main_S1": {
+  "lgcn2_s0": 465,
+  "lgcn2_s1": 410,
+  "lgcn2_s2": 436,
+  "lgcn2_s3": 427,
+  "lgcn2_s4": 408,
+  "lgcn3_s0": 421,
+  "lgcn3_s1": 465,
+  "lgcn3_s2": 472,
+  "lgcn3_s3": 470,
+  "lgcn3_s4": 439,
+  "mf_s0": 501,
+  "mf_s1": 526,
+  "mf_s2": 555,
+  "mf_s3": 530,
+  "mf_s4": 454,
+  "popularity_s0": 0
+ },
+ "definitions": "GOWALLA_POSTHOC_20261211.md",
+ "inputs_sha256": {
+  "lgcn2_s0": "c43824af4a48abc0ceaa3d42c8b9dd01f517211b42ba825032aafc6f7f01c7c7",
+  "lgcn2_s1": "36a2e09b087ae172426b3e12266154b84216fd91cc37f40f154cf42136c14c80",
+  "lgcn2_s2": "9e54d5ee12929ea41046c4c4ebc8bd24d421f4406f6c60bdfadc87f3f1762a61",
+  "lgcn2_s3": "6b68f25830a48325ffbd0f680f4ed547c5fd934c4deafe2c93bc9ab57f2e2000",
+  "lgcn2_s4": "b63a51d67899f5a09c4cbe9c0a3314ae64bf5835c8df993b716a447cf3c89c34",
+  "lgcn3_s0": "424780a20b1da5e70dae8a6e9a48dda9c6e79a0f5916cf62ea32d1888fc3dc62",
+  "lgcn3_s1": "c62a3b6484a33b2782422f9128904fa7c13215088440fc3e589ba4923003f86a",
+  "lgcn3_s2": "a316e9dd02dc8364e69c87997d339062f2e3ef9f05f704f596871671f41457d7",
+  "lgcn3_s3": "7ee51beb996bf09e9ac5b505f0f3e026a97a1b871ebee7d20ccd73460819dd09",
+  "lgcn3_s4": "03251cf82d3efe7a880b166874031995540f312f06bd7f630777e1f84139eb51",
+  "mf_s0": "f553d53d61f4a1d94003a2e9f5b1971f77c356e5643e6b5a8d7977aaa156b2c5",
+  "mf_s1": "5962162c8a8efb20d71939a591e728cac5417620466e100fc2c91c6eeffd46f4",
+  "mf_s2": "2356e2de822fa6c832fce0ce7ec960c3ef6312012f7ec5e059887387b6076748",
+  "mf_s3": "e9908d493f972ea06c557fc9ec700d1babffc093a12d7db1025e3ec52ad38abc",
+  "mf_s4": "044b7c09bde9016bd3504aaff047b8fec118a6112c205cb61eec54a1f4390109",
+  "popularity_s0": "74d3279f0dc181109dc4a21b730795269076deac5a80d8314c7d432c6b4ca37d"
+ },
+ "largest_difference_from_main_S1": 1.0992096888262637e-07,
+ "numpy": "1.26.4",
+ "reps": 2000,
+ "target_files_sha256": "8a66e88d583d8929372a7924eb0ebaf875b9c93f8ef1a1864c4d2ed22dd4dd69"
+}

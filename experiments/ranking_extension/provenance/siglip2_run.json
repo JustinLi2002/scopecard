@@ -1,0 +1,28 @@
+{
+  "index": "cde7b4f87671864b87f0172a32def013f938a9aae2d5ab1b11f03ebe35d8f294",
+  "embeddings": "efdf8eafc651dfb1556069380396bc4ba8d11d92ea74890c0101675a353cdd5d",
+  "model_manifest": "f2b51ebd97962e4914893f5d655ca440a825822c6c88c45dd219321fab7be0b3",
+  "device": "cuda",
+  "batch": 48,
+  "text_batch": 128,
+  "seconds": 115.8,
+  "peak_gpu_bytes": 1888335360,
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.27.0",
+    "numpy": "2.5.1",
+    "pillow": "12.3.0"
+  },
+  "python": "3.14.3",
+  "timing_scope": "seconds and peak_gpu_bytes describe the initial full encoding",
+  "text_correction": {
+    "transformation": "str.lower before tokenization",
+    "original_embeddings": "e14da1e2db005a5834d5c8975ede9e77e1f3bc3ad94ba8f9a06b027d209f07e6",
+    "text_only_seconds": 57.7,
+    "peak_gpu_bytes": 1812379136,
+    "first_batch_max_abs_error": 0.0,
+    "unchanged_texts": 3699,
+    "unchanged_max_abs_error": 0.0,
+    "input_case_changes": 21301
+  }
+}

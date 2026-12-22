@@ -1,0 +1,11 @@
+{
+  "repo": "undefined443/coco-karpathy-wds",
+  "rev": "cfebcb4fcca789339e869dc14edd4a180177a995",
+  "files": {
+    "test/test-00000.tar": "2c0f36957e7ccadef35e1ad774ddc1d24b80292edd2b8591acc1e68e0d4667b1",
+    "test/test-00001.tar": "4ff85c36e37bf0bd82452e4f1e633afaa2efce93540e30a9732974b210793ae9",
+    "test/test-00002.tar": "e223950e0527154e165977b4df23e407775e0d75f68777fef1c6cac8937098ec",
+    "test/test-00003.tar": "e00ad3aa1d859d8184393452314bc6111b0dd17746ab1cae65298bad056acb3c",
+    "test/test-00004.tar": "9e482771612c7ad0d0e0a71942dcb95174ece9884ea1d668ee2a5e8815be9940"
+  }
+}

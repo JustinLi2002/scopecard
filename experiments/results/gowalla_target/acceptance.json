@@ -1,0 +1,75 @@
+{
+ "all_passed": true,
+ "checks": {
+  "1 snapshot": {
+   "bytes": 105470044,
+   "passed": true,
+   "records": 6442892,
+   "sha256": "c1c3e19effba649b6c89aeab3c1f9459fad88cfdc2b460fc70fd54e295d83ea0"
+  },
+  "2 universe": {
+   "locations": 1280969,
+   "pairs": 3981334,
+   "passed": true,
+   "stored_pairs_equal": true,
+   "users": 107092
+  },
+  "3 release identity and positives": {
+   "R_on_rectangle": 1027370,
+   "items": 40981,
+   "passed": true,
+   "rectangle_equals_release": true,
+   "release_pairs_not_in_R": 0,
+   "stored_identity": true,
+   "test": 217242,
+   "train": 810128,
+   "users": 29858
+  },
+  "4 regions": {
+   "O": 40981,
+   "U": 1239988,
+   "W_rule": 0.9680078128354395,
+   "passed": true
+  },
+  "5 W_q matches the card": {
+   "W_q": {
+    "max": 0.968757,
+    "mean": 0.968032,
+    "median": 0.968022,
+    "min": 0.967987
+   },
+   "card_compared": true,
+   "passed": true
+  },
+  "6 pair roles": {
+   "counts": {
+    "bench_test": 217242,
+    "bench_train": 729117,
+    "bench_valid": 81011,
+    "extra": 2953964
+   },
+   "coverage": {
+    "release_locations": true,
+    "release_users": true,
+    "target_locations": true,
+    "target_users": true
+   },
+   "passed": true,
+   "users_with_valid_pair": 23857,
+   "valid_returned_to_training": 2,
+   "valid_share_of_release_train": 0.09999777812888827
+  },
+  "7 coordinates": {
+   "coordinate_ids_consistent": true,
+   "locations_with_invalid_coordinate": 31,
+   "locations_with_more_than_one_coordinate": 297,
+   "passed": true
+  },
+  "8 byte-identical rebuild": {
+   "note": "run on HPC with --reference",
+   "passed": null
+  }
+ },
+ "design": "MEASURED_C_GOWALLA_DESIGN.md Section 2, fixed 2026-12-08",
+ "target_files_sha256": "8a66e88d583d8929372a7924eb0ebaf875b9c93f8ef1a1864c4d2ed22dd4dd69"
+}

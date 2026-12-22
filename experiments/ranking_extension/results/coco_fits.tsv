@@ -1,0 +1,5 @@
+model	dim	image_batch	text_batch	text_only_seconds	seconds	peak_mib	verified	fp64_diff_rows	fp64_hit_diff_rows	model_rev
+clip	512	64	128	0	64.3	801.65	200	0	0	3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268
+openclip	768	24	96	0	202.6	1943.73	200	0	0	1627032197142fbe2a7cfec626f4ced3ae60d07a
+siglip2	768	48	128	57.7	115.8	1800.86	200	0	0	75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2
+qwen	2048	4	16	0	691.3	4346.51	200	0	0	9f2f7e710d6d81056aa5c0a4f04764fec6bb7bda

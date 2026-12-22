@@ -1,0 +1,154 @@
+{
+  "repository": "https://github.com/kuandeng/LightGCN",
+  "commit": "b067ec05f16a24e0e1efe63cd82385f0c469af20",
+  "checked_at_utc": "2026-10-19T01:30:45.868479+00:00",
+  "files": [
+    {
+      "path": "pilot_data/recommendation/LightGCN/README.md",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/README.md",
+      "bytes": 4707,
+      "sha256": "be7d130e751d061525ac6527b6ea5cc2eab411b56770b289972b6cbe7ad7859c",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/LightGCN.py",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/LightGCN.py",
+      "bytes": 32428,
+      "sha256": "16829afe3cf6a9d00fa209adbe833e3f247735126f456a162a6785131dea84ea",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/utility/load_data.py",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/utility/load_data.py",
+      "bytes": 12098,
+      "sha256": "60ee3a2aa09780419052f9a771dc5c8da7af9be652945938bf6a9d2d28e5b12f",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/utility/batch_test.py",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/utility/batch_test.py",
+      "bytes": 3430,
+      "sha256": "49bb1e98854fcea6ca2ada93952a3305fb72bb8749b56d6835f2e04b708282c7",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/utility/parser.py",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/utility/parser.py",
+      "bytes": 3760,
+      "sha256": "6764927275969093a92d99b2abc6a656e6883c70482976d722e45fd1caa5b73c",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/evaluator/__init__.py",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/evaluator/__init__.py",
+      "bytes": 301,
+      "sha256": "3f460d5d8ca15a19555d403679fbec8ca5f135eb8506ffc7486f06b5d9bd0cbe",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/evaluator/python/evaluate_foldout.py",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/evaluator/python/evaluate_foldout.py",
+      "bytes": 2678,
+      "sha256": "8598b1b504b2ddee8c0aa6161c32f64d6d49c385e4fab257d8a4708c99dcfa02",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/evaluator/cpp/apt_evaluate_foldout.pyx",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/evaluator/cpp/apt_evaluate_foldout.pyx",
+      "bytes": 2536,
+      "sha256": "c5f064be614784cbbd25db7052d0667df8e1850762b96c7fe32f8bbeb5ccbaa6",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/evaluator/cpp/include/evaluate_foldout.h",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/evaluator/cpp/include/evaluate_foldout.h",
+      "bytes": 5708,
+      "sha256": "9c84f2a11d7c43629aa76cfd1e1fcd7d8768deeb1620f2d0349e86c3f67c3dc5",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/Data/gowalla/train.txt",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/Data/gowalla/train.txt",
+      "bytes": 4633414,
+      "sha256": "7244696fdeb23911319cf7b689f2e15a3c4c92549c873a5677b44e3f13cc3e62",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/Data/gowalla/test.txt",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/Data/gowalla/test.txt",
+      "bytes": 1372559,
+      "sha256": "099a2a73924e4b754dc6efd730d764f492321b53c38eb93298850c83acf57be3",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/Data/gowalla/user_list.txt",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/Data/gowalla/user_list.txt",
+      "bytes": 351203,
+      "sha256": "5344c4d0deef610e1f148f23ad216a0db03b36f88834cd39a06786a672c5f5a1",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/Data/gowalla/item_list.txt",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/Data/gowalla/item_list.txt",
+      "bytes": 506926,
+      "sha256": "6b186f92890cc3f0c15a6dae5d6285f125a302bb8c5ea0cd9a16cf9c16347139",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/Data/yelp2018/train.txt",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/Data/yelp2018/train.txt",
+      "bytes": 6904880,
+      "sha256": "1e9568725a9e833d0ac3bae01c94cd95367f73b3bb6104fd26b5f65ea5054093",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/Data/yelp2018/test.txt",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/Data/yelp2018/test.txt",
+      "bytes": 1986152,
+      "sha256": "9cd9b37926cd1447a06625ffa7914527573fb097c10cb0bbdb1d1b8ded3742fe",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/Data/yelp2018/user_list.txt",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/Data/yelp2018/user_list.txt",
+      "bytes": 907278,
+      "sha256": "4931519d8b3c40d71a34cc386c3287b6d63c1be9a82edd7ee6bfad765e640778",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/Data/yelp2018/item_list.txt",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/Data/yelp2018/item_list.txt",
+      "bytes": 1092298,
+      "sha256": "1091bc824b60561906df552f2f7cb3ec61767b1e46fd4386b44400ae49712007",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/Data/amazon-book/train.txt",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/Data/amazon-book/train.txt",
+      "bytes": 14125691,
+      "sha256": "529066026085919381acd4ce19f69e9eafa4af3fef1a10119ea5551cc2ef8530",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/Data/amazon-book/test.txt",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/Data/amazon-book/test.txt",
+      "bytes": 3848611,
+      "sha256": "6250754994dd953b91b48dccdd77a73f318e0634b4757c2abfcc9d33a54ab0f5",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/Data/amazon-book/user_list.txt",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/Data/amazon-book/user_list.txt",
+      "bytes": 1080734,
+      "sha256": "b59cc7e4a1826e1eb313c4f0557bdafbb70661346d9c93911b97fe0e9fbd7078",
+      "cached_at_run": false
+    },
+    {
+      "path": "pilot_data/recommendation/LightGCN/Data/amazon-book/item_list.txt",
+      "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/Data/amazon-book/item_list.txt",
+      "bytes": 1546089,
+      "sha256": "8eee6caf6e666d95fc24ca8e0ec089ee90b1b2d1dc17933726359a6b3ecd62cb",
+      "cached_at_run": false
+    }
+  ]
+}

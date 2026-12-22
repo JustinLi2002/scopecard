@@ -1,0 +1,33 @@
+{
+ "block": 128,
+ "checks": {
+  "W_mean_matches_build": true,
+  "ndcg_C_gt_O": 0,
+  "o_prefix_violations": 0,
+  "recall_C_gt_O": 0
+ },
+ "code_sha256": {
+  "gowalla_common.py": "40f6f5d8f643ac40d4a0682773377d67e32df4f88608596b64f7c7c916b17bf7",
+  "gowalla_torch.py": "9229a613498b0531c23ba290d2f72be34f7ce273a34b7fe4511fbc327c8f3f66",
+  "score_gowalla.py": "04dc49fdf8ecb9d2692aca9b461a07cd879e34d25bab922448e8c5d423022a91"
+ },
+ "design": "MEASURED_C_GOWALLA_DESIGN.md Sections 4, 5, 9, 15; fixed 2026-12-08",
+ "device": "NVIDIA L40S",
+ "files_sha256": {
+  "counts.npz": "deae6ed552192071607b43a79d3ac751519f5f4d6cba9c468281ef52f422e5e6",
+  "topk.npz": "c3cbc5910b4eed50713cf5ff7a9841cf2c107ce39852219e5c6b02fe8eef480c"
+ },
+ "kind": "E1",
+ "mode": "full",
+ "numpy": "1.26.4",
+ "passed": true,
+ "rows": 217242,
+ "seconds": 1.3640064224600792,
+ "setup_seconds": 0.6535526290535927,
+ "source": {
+  "model": "popularity"
+ },
+ "target_files_sha256": "8a66e88d583d8929372a7924eb0ebaf875b9c93f8ef1a1864c4d2ed22dd4dd69",
+ "torch": "2.4.0+cu124",
+ "users": 29858
+}

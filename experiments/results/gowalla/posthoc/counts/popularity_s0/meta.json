@@ -1,0 +1,32 @@
+{
+ "against_main_S1": {
+  "comparisons": 13242249428,
+  "comparisons_that_differ": 0,
+  "largest_difference": 0,
+  "rows": 217242,
+  "rows_that_differ": 0
+ },
+ "classes": 100,
+ "code_sha256": {
+  "count_gowalla_local.py": "0f91dd6310e80676048e77ef7a5bbdfebc201be9d2198637eae82031221a7d83",
+  "gowalla_common.py": "40f6f5d8f643ac40d4a0682773377d67e32df4f88608596b64f7c7c916b17bf7"
+ },
+ "count_seconds": 37.58485120162368,
+ "definitions": "GOWALLA_POSTHOC_20261211.md",
+ "files_sha256": {
+  "class_counts.npz": "74d3279f0dc181109dc4a21b730795269076deac5a80d8314c7d432c6b4ca37d"
+ },
+ "main_counts_sha256": "6f580b79a0c153e96ef906105745929ddebd2a731f70c0e238eb4a6a2e9bcfcc",
+ "n_sha256": "2de658e39bbb97448500a8c7cd6327b925dc916bfd973daa8af3c67943325d38",
+ "numpy": "1.26.4",
+ "partial": false,
+ "passed": true,
+ "seconds": 41.67127164825797,
+ "source": {
+  "model": "popularity"
+ },
+ "target_files_sha256": "8a66e88d583d8929372a7924eb0ebaf875b9c93f8ef1a1864c4d2ed22dd4dd69",
+ "threads": 8,
+ "torch": null,
+ "users": 29858
+}

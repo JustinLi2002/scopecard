@@ -1,0 +1,38 @@
+{
+ "against_main_S1": {
+  "comparisons": 13242249428,
+  "comparisons_that_differ": 410,
+  "largest_difference": 1,
+  "rows": 217242,
+  "rows_that_differ": 319
+ },
+ "classes": 100,
+ "code_sha256": {
+  "count_gowalla_local.py": "0f91dd6310e80676048e77ef7a5bbdfebc201be9d2198637eae82031221a7d83",
+  "gowalla_common.py": "40f6f5d8f643ac40d4a0682773377d67e32df4f88608596b64f7c7c916b17bf7",
+  "gowalla_torch.py": "9229a613498b0531c23ba290d2f72be34f7ce273a34b7fe4511fbc327c8f3f66"
+ },
+ "count_seconds": 21.327112037688494,
+ "definitions": "GOWALLA_POSTHOC_20261211.md",
+ "files_sha256": {
+  "class_counts.npz": "36a2e09b087ae172426b3e12266154b84216fd91cc37f40f154cf42136c14c80"
+ },
+ "main_counts_sha256": "274a0c4c443d2f1bfb78b98cff62da408846440d6f880cb38c91da38632b997d",
+ "n_sha256": "2de658e39bbb97448500a8c7cd6327b925dc916bfd973daa8af3c67943325d38",
+ "numpy": "1.26.4",
+ "partial": false,
+ "passed": true,
+ "seconds": 36.56370581313968,
+ "source": {
+  "K": 2,
+  "best_sha256": "40eb06fead1ae6942f4e98f100af9cdc001a876e23483a0834ed04a59472ffeb",
+  "epoch": 450,
+  "model": "run",
+  "run": "/home/anon/benchscope4/gowalla/runs/E2/lgcn2_s1",
+  "seed": 1
+ },
+ "target_files_sha256": "8a66e88d583d8929372a7924eb0ebaf875b9c93f8ef1a1864c4d2ed22dd4dd69",
+ "threads": 8,
+ "torch": "2.4.0+cu124",
+ "users": 29858
+}

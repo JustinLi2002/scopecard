@@ -1,0 +1,67 @@
+{
+  "means": {
+    "2": {
+      "base": 0.16819810494949716,
+      "lr_half": 0.16864622065303175,
+      "lr_double": 0.1660490629676096,
+      "l2_half": 0.17634100858487167,
+      "l2_double": 0.16013270379407507
+    },
+    "3": {
+      "base": 0.1655733441672399,
+      "lr_half": 0.16385569771852954,
+      "lr_double": 0.16500248212311097,
+      "l2_half": 0.17458841491226174,
+      "l2_double": 0.15497864420066076
+    }
+  },
+  "selected": {
+    "2": "l2_half",
+    "3": "l2_half"
+  },
+  "inputs": {
+    "base_K2_s0": "eef032f5dc988dd5fbddbbed5b091be7da68c6f2b9a8f7f478d4226b3132f084",
+    "base_K2_s1": "79c187fc5d09be5671c378278412048185a874398414ca48b5a4e63da20868b3",
+    "base_K3_s0": "cc32d5a5ac7ef811a95b75930147ea4b718a866f943fba14c79fec58cf120c74",
+    "base_K3_s1": "663be5aee484382adf07f3ad28dbb4a3fbeaf8b2bbab146ff90c8607aac8d96e",
+    "lr_half_K2_s0": "9b45fe23403383c96b127d4ee458eb19e035e9660821897be8dffeba0ee513d1",
+    "lr_half_K2_s1": "b5659f092c1e2f2c9ec05058535630f4bc9bd81c1481212e9eaf8fa98d9c5b4c",
+    "lr_half_K3_s0": "d92be424b7738305d1e04ec3c31228119ec1cbb9b95476c010c4a2c10e7635d8",
+    "lr_half_K3_s1": "bb687b839355bd6ed63a9931914a5c42ee4f6bae387f7d02c8f911e139be7f24",
+    "lr_double_K2_s0": "174ca6a9a9578735fb0f520645a6ed6c8fb71c15ae2c6702090a3a89f4312011",
+    "lr_double_K2_s1": "908eaa25f4af1c3baa62c64192e990d26382f39d12caf42bb3a466da536c5d4d",
+    "lr_double_K3_s0": "fbe82d6890f2cb79b5e22e82207382046ca41f8189ba8f6753742fe6f6fa22ec",
+    "lr_double_K3_s1": "dc3d54bf9ce2426143f21b8b0d9fff1d214cae40af08a88b444156ef9d0a2080",
+    "l2_half_K2_s0": "9282490eca838ef6798bee168fd5c323aef512c0f30608932cd270c7c90d8d93",
+    "l2_half_K2_s1": "06920676795a5ebcc76fa178b1e877f42fc5489541f06c9d2f48906f7c5abac0",
+    "l2_half_K3_s0": "44e39b710705bb31f734696cabfb38a36526e2f968a81536ecca1ead9d007a5e",
+    "l2_half_K3_s1": "e7028294d3e99363958b665199a401c5735c7841dd3feac427141c40cf6e4c7f",
+    "l2_double_K2_s0": "ffe19d09f70021bfa8459aa32441e67e1be9c6cfd3847bbeb67efa8fa9a5bddb",
+    "l2_double_K2_s1": "e840eac186ec6a6298120830e717852fc75161c9450aa89a8db339e86b4e91cf",
+    "l2_double_K3_s0": "d937967d41c48975b5082ac3fda1bc2440d9b4b0b9e542e37be71f343617efd4",
+    "l2_double_K3_s1": "e37292d714621adc704a2cd407d3c9ac75568ebcb158eac67e7dd416ea04b5d4"
+  },
+  "target": "8a66e88d583d8929372a7924eb0ebaf875b9c93f8ef1a1864c4d2ed22dd4dd69",
+  "grid": {
+    "base": [
+      0.001,
+      0.0001
+    ],
+    "lr_half": [
+      0.0005,
+      0.0001
+    ],
+    "lr_double": [
+      0.002,
+      0.0001
+    ],
+    "l2_half": [
+      0.001,
+      5e-05
+    ],
+    "l2_double": [
+      0.001,
+      0.0002
+    ]
+  }
+}

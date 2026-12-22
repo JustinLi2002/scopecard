@@ -1,0 +1,6 @@
+tier 1: 32 runs loaded; 29858 users, 217242 positives; every run agrees with target 8a66e88d583d
+checks passed for every run: configuration, checkpoint, positives, candidate numbers of every user (full set, S1, S2 per bin, S3), lists against Recall@20, no metric over C above its value over O, AUC(C) = (1 - W) AUC(O) + W AUC(U) for every user
+score code versions: 1
+train code versions: 1
+bootstrap: 2000 replicates; 29858 users; 595 home cells
+wrote 5169 records and 432 categories to analysis

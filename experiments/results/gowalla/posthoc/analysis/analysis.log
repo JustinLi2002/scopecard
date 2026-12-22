@@ -1,0 +1,5 @@
+16 runs, 29858 users, 217242 positives; candidate numbers per class equal in every run and as derived from the target
+S1 comparisons that differ from the main scoring (rounding), over all runs: 6979
+popularity at equal degree: AUC on O equals AUC on U for every user
+S1 recomputed: 424 records against the main analysis, largest difference 1.1e-07
+wrote 1706 records and 144 categories

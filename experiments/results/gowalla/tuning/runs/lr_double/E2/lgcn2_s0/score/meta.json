@@ -1,0 +1,38 @@
+{
+ "block": 128,
+ "checks": {
+  "W_mean_matches_build": true,
+  "ndcg_C_gt_O": 0,
+  "o_prefix_violations": 0,
+  "recall_C_gt_O": 0
+ },
+ "code_sha256": {
+  "gowalla_common.py": "40f6f5d8f643ac40d4a0682773377d67e32df4f88608596b64f7c7c916b17bf7",
+  "gowalla_torch.py": "9229a613498b0531c23ba290d2f72be34f7ce273a34b7fe4511fbc327c8f3f66",
+  "score_gowalla.py": "04dc49fdf8ecb9d2692aca9b461a07cd879e34d25bab922448e8c5d423022a91"
+ },
+ "design": "MEASURED_C_GOWALLA_DESIGN.md Sections 4, 5, 9, 15; fixed 2026-12-08",
+ "device": "NVIDIA A100 80GB PCIe",
+ "files_sha256": {
+  "counts.npz": "c74811cf3746854fc896fed733a65c5890858711f880a4354a1c3d37469ec1a7",
+  "topk.npz": "4dda80a59e82cb114d41ceaad53f88e64bab15e03a27c8dbb1910dd020d45769"
+ },
+ "kind": "E2",
+ "mode": "full",
+ "numpy": "1.26.4",
+ "passed": true,
+ "rows": 217242,
+ "seconds": 27.4574920758605,
+ "setup_seconds": 4.08120122551918,
+ "source": {
+  "K": 2,
+  "best_sha256": "98e6851dfb34a4f6c1d7c708e1dbf9f31b8b31a0d81e913faa002aca52937ff3",
+  "epoch": 220,
+  "model": "run",
+  "run": "/home/anon/benchscope4/gowalla/tune_20261215/output/runs/lr_double/E2/lgcn2_s0",
+  "seed": 0
+ },
+ "target_files_sha256": "8a66e88d583d8929372a7924eb0ebaf875b9c93f8ef1a1864c4d2ed22dd4dd69",
+ "torch": "2.4.0+cu124",
+ "users": 29858
+}

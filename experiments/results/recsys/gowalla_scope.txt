@@ -1,0 +1,9 @@
+[gowalla] release: users 29858 (list 29858), items 40981 (list 40981), interactions 1027370 (train 810128, test 217242, train/test overlap 0)
+  10-core inside the release: users with < 10 1, items with < 10 0, min user degree 9, min item degree 10
+  test interactions whose item is absent from train 0, whose user is absent from train 0
+  raw source: users 107092, items 1280969, distinct user-item pairs 3981334
+  release users in raw 29858, items in raw 40981, interactions in raw 1027370 of 1027370
+  raw 10-core: users 29858, items 40988, pairs 1027464 | equal to release: users True, items False, pairs False | Jaccard users 1.0000, items 0.9998, pairs 0.9999
+  release inside the raw 10-core: users 29858 of 29858, items 40981 of 40981, pairs 1027370 of 1027370 | raw 10-core users not in release 0, items 7
+  W (unobserved user-item pairs, universe = raw source users x items): 0.991088
+  retained users 0.2788, items 0.0320, interactions 0.2580

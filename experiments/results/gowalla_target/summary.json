@@ -1,0 +1,215 @@
+{
+ "composition": {
+  "E2_training_degree": {
+   "O": {
+    "max": 1629.0,
+    "mean": 21.6500573436,
+    "median": 13.0,
+    "n": 40981,
+    "p10": 8.0,
+    "p90": 38.0,
+    "share_0": 0.0,
+    "share_1": 2.44015519387e-05
+   },
+   "U": {
+    "max": 85.0,
+    "mean": 2.2547314974,
+    "median": 1.0,
+    "n": 1239988,
+    "p10": 1.0,
+    "p90": 5.0,
+    "share_0": 0.0,
+    "share_1": 0.510525908315
+   }
+  },
+  "S1": {
+   "U_share_of_local_candidates": {
+    "max": 0.99953303759,
+    "mean": 0.923422754278,
+    "median": 0.927054716423,
+    "n": 29858,
+    "p10": 0.870181997208,
+    "p90": 0.96776879049,
+    "share_0": 0.0,
+    "share_1": 0.0
+   },
+   "cells_per_query": {
+    "max": 174.0,
+    "mean": 6.59729385759,
+    "median": 5.0,
+    "n": 29858,
+    "p10": 2.0,
+    "p90": 13.0,
+    "share_0": 0.0,
+    "share_1": 0.0687587916136
+   },
+   "local_candidates_per_query": {
+    "max": 382785.0,
+    "mean": 45774.2643178,
+    "median": 41151.0,
+    "n": 29858,
+    "p10": 14163.5,
+    "p90": 81801.0,
+    "share_0": 0.0,
+    "share_1": 0.0
+   },
+   "queries_dropped": 0,
+   "queries_dropped_no_local_O": 0,
+   "queries_dropped_no_local_U": 0,
+   "queries_without_valid_training_coordinate": 0
+  },
+  "S2_bins": {
+   "O": [
+    1,
+    12,
+    172,
+    8796,
+    20409,
+    8959,
+    1809,
+    823
+   ],
+   "U": [
+    633046,
+    269156,
+    204162,
+    117160,
+    15875,
+    573,
+    16,
+    0
+   ],
+   "bins": [
+    "1",
+    "2",
+    "3-4",
+    "5-9",
+    "10-19",
+    "20-49",
+    "50-99",
+    "100+"
+   ]
+  },
+  "S3": {
+   "dropped_candidates_at_invalid_coordinates": 336,
+   "dropped_candidates_per_query": {
+    "O": {
+     "max": 159.0,
+     "mean": 3.36214749816,
+     "median": 0.0,
+     "n": 29858,
+     "p10": 0.0,
+     "p90": 1.0,
+     "share_0": 0.78173353875,
+     "share_1": 0.121642440887
+    },
+    "U": {
+     "max": 1137.0,
+     "mean": 19.3052113336,
+     "median": 1.0,
+     "n": 29858,
+     "p10": 0.0,
+     "p90": 7.0,
+     "share_0": 0.409605465872,
+     "share_1": 0.203228615446
+    }
+   },
+   "largest_colocated_group": 601,
+   "locations_with_colocated_duplicate": {
+    "O": 897,
+    "U": 40792,
+    "all": 41689,
+    "share_all": 0.0325448937484
+   },
+   "queries_with_dropped_candidates": 18871
+  },
+  "U_locations_with_E2_degree_ge_10": 16464
+ },
+ "coordinates": {
+  "cells_used": 3434,
+  "distinct_coordinates": 1256398,
+  "invalid_rule": "|lat| > 90, |lon| > 180 or exactly (0, 0)",
+  "locations_with_invalid_coordinate": 31,
+  "locations_with_more_than_one_coordinate": 297,
+  "rule": "most frequent (lat, lon) among the location's check-ins; ties to the smallest pair"
+ },
+ "design": "MEASURED_C_GOWALLA_DESIGN.md, fixed 2026-12-08",
+ "inputs": {
+  "release": {
+   "sha256": {
+    "item_list.txt": "6b186f92890cc3f0c15a6dae5d6285f125a302bb8c5ea0cd9a16cf9c16347139",
+    "test.txt": "099a2a73924e4b754dc6efd730d764f492321b53c38eb93298850c83acf57be3",
+    "train.txt": "7244696fdeb23911319cf7b689f2e15a3c4c92549c873a5677b44e3f13cc3e62",
+    "user_list.txt": "5344c4d0deef610e1f148f23ad216a0db03b36f88834cd39a06786a672c5f5a1"
+   },
+   "url": "https://raw.githubusercontent.com/kuandeng/LightGCN/b067ec05f16a24e0e1efe63cd82385f0c469af20/Data/gowalla/"
+  },
+  "snap": {
+   "bytes": 105470044,
+   "name": "loc-gowalla_totalCheckins.txt.gz",
+   "sha256": "c1c3e19effba649b6c89aeab3c1f9459fad88cfdc2b460fc70fd54e295d83ea0",
+   "url": "https://snap.stanford.edu/data/loc-gowalla_totalCheckins.txt.gz"
+  }
+ },
+ "queries": {
+  "W_q": {
+   "max": 0.968756693542,
+   "mean": 0.968032432556,
+   "median": 0.968022316221,
+   "min": 0.967986651662
+  },
+  "n": 29858,
+  "positives": 217242,
+  "positives_per_user": {
+   "max": 203.0,
+   "mean": 7.27583897113,
+   "median": 4.0,
+   "n": 29858,
+   "p10": 3.0,
+   "p90": 14.0,
+   "share_0": 0.0,
+   "share_1": 3.34918614777e-05
+  }
+ },
+ "regions": {
+  "O": 40981,
+  "U": 1239988,
+  "W_rule": 0.968007812835
+ },
+ "release": {
+  "R_on_release_rectangle_equals_release": true,
+  "items": 40981,
+  "pairs": 1027370,
+  "test_pairs": 217242,
+  "train_pairs": 810128,
+  "users": 29858
+ },
+ "roles": {
+  "bench_test": 217242,
+  "bench_train": 729117,
+  "bench_valid": 81011,
+  "extra": 2953964,
+  "locations_with_valid_pair": 30236,
+  "users_with_valid_pair": 23857,
+  "valid_drawn": 81013,
+  "valid_returned_to_training": 2,
+  "valid_share_of_release_train": 0.0999977781289
+ },
+ "seed": 20261208,
+ "training_sets": {
+  "E1_nodes": 70839,
+  "E1_pairs": 729117,
+  "E2_nodes": 1388061,
+  "E2_pairs": 3683081,
+  "release_locations_without_bench_train_pair": 0,
+  "release_users_without_bench_train_pair": 0,
+  "target_locations_without_E2_training_pair": 0,
+  "target_users_without_E2_training_pair": 0
+ },
+ "universe": {
+  "locations": 1280969,
+  "pairs": 3981334,
+  "records": 6442892,
+  "users": 107092
+ }
+}

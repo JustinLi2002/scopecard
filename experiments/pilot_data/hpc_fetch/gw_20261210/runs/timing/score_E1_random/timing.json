@@ -1,0 +1,26 @@
+{
+ "block": 128,
+ "code_sha256": {
+  "gowalla_common.py": "40f6f5d8f643ac40d4a0682773377d67e32df4f88608596b64f7c7c916b17bf7",
+  "gowalla_torch.py": "9229a613498b0531c23ba290d2f72be34f7ce273a34b7fe4511fbc327c8f3f66",
+  "score_gowalla.py": "e187ab86857445f3c6ecdb2de11082d5178aeb53342c994e980171afbecbc45c"
+ },
+ "design": "MEASURED_C_GOWALLA_DESIGN.md Sections 4, 5, 9, 15; fixed 2026-12-08",
+ "device": "NVIDIA L40S",
+ "kind": "E1",
+ "mode": "timing",
+ "numpy": "1.26.4",
+ "peak_gpu_gib": 0.3124394416809082,
+ "projected_seconds_all_queries": 1.2252927754379925,
+ "seconds": 0.08404446393251419,
+ "setup_seconds": 0.8099709004163742,
+ "source": {
+  "K": 3,
+  "model": "random",
+  "seed": 0,
+  "untrained": true
+ },
+ "target_files_sha256": "8a66e88d583d8929372a7924eb0ebaf875b9c93f8ef1a1864c4d2ed22dd4dd69",
+ "torch": "2.4.0+cu124",
+ "users": 2048
+}

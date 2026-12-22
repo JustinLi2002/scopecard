@@ -1,0 +1,17 @@
+{
+  "index": "cde7b4f87671864b87f0172a32def013f938a9aae2d5ab1b11f03ebe35d8f294",
+  "embeddings": "ec62b424840485177b2c31e342e05ed7e861e18abf32137c2db8d9d742390f40",
+  "model_manifest": "eab7b535e2cede556b99fbc79992cc88e411ddf59537312ca30eb9734e507e84",
+  "device": "cuda",
+  "batch": 64,
+  "text_batch": 128,
+  "seconds": 64.3,
+  "peak_gpu_bytes": 840591872,
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.27.0",
+    "numpy": "2.5.1",
+    "pillow": "12.3.0"
+  },
+  "python": "3.14.3"
+}

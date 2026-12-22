@@ -1,0 +1,212 @@
+{
+  "source_url": "https://snap.stanford.edu/data/loc-gowalla_totalCheckins.txt.gz",
+  "source_sha256": "c1c3e19effba649b6c89aeab3c1f9459fad88cfdc2b460fc70fd54e295d83ea0",
+  "source_bytes": 105470044,
+  "checkin_records": 6442892,
+  "distinct_pairs": 3981334,
+  "raw_users": 107092,
+  "raw_items": 1280969,
+  "release_users_absent_from_source": 0,
+  "release_items_absent_from_source": 0,
+  "release_pairs_absent_from_source": 0,
+  "raw_induced_on_release_entities": {
+    "users": 29858,
+    "items": 40981,
+    "interactions": 1027370,
+    "user_symmetric_difference": 0,
+    "item_symmetric_difference": 0,
+    "release_pairs_absent": 0,
+    "source_pairs_not_in_release": 0,
+    "exact_release_match": true
+  },
+  "single_pass_degree_10": {
+    "users": 65253,
+    "items": 57445,
+    "interactions": 1339108,
+    "user_symmetric_difference": 35395,
+    "item_symmetric_difference": 16464,
+    "release_pairs_absent": 0,
+    "source_pairs_not_in_release": 311738,
+    "exact_release_match": false
+  },
+  "maximal_bipartite_10_core": {
+    "users": 29858,
+    "items": 40988,
+    "interactions": 1027464,
+    "user_symmetric_difference": 0,
+    "item_symmetric_difference": 7,
+    "release_pairs_absent": 0,
+    "source_pairs_not_in_release": 94,
+    "exact_release_match": false
+  },
+  "core_items_missing_from_release": [
+    {
+      "source_item_id": 5446526,
+      "core_degree": 12
+    },
+    {
+      "source_item_id": 5616602,
+      "core_degree": 17
+    },
+    {
+      "source_item_id": 5700160,
+      "core_degree": 10
+    },
+    {
+      "source_item_id": 5700699,
+      "core_degree": 10
+    },
+    {
+      "source_item_id": 5751246,
+      "core_degree": 11
+    },
+    {
+      "source_item_id": 5775378,
+      "core_degree": 10
+    },
+    {
+      "source_item_id": 5838873,
+      "core_degree": 24
+    }
+  ],
+  "release_user_below_10": {
+    "source_user_id": 59022,
+    "release_user_id": 28965,
+    "raw_degree": 122,
+    "core_degree": 10,
+    "release_degree": 9
+  },
+  "core_iterations": [
+    {
+      "users": 107092,
+      "items": 1280969,
+      "pairs_before": 3981334,
+      "pairs_after": 1339108
+    },
+    {
+      "users": 65253,
+      "items": 57445,
+      "pairs_before": 1339108,
+      "pairs_after": 1174010
+    },
+    {
+      "users": 34796,
+      "items": 54671,
+      "pairs_before": 1174010,
+      "pairs_after": 1090400
+    },
+    {
+      "users": 34158,
+      "items": 44370,
+      "pairs_before": 1090400,
+      "pairs_after": 1064843
+    },
+    {
+      "users": 31255,
+      "items": 44021,
+      "pairs_before": 1064843,
+      "pairs_after": 1047467
+    },
+    {
+      "users": 31147,
+      "items": 42069,
+      "pairs_before": 1047467,
+      "pairs_after": 1040489
+    },
+    {
+      "users": 30379,
+      "items": 41999,
+      "pairs_before": 1040489,
+      "pairs_after": 1035097
+    },
+    {
+      "users": 30347,
+      "items": 41400,
+      "pairs_before": 1035097,
+      "pairs_after": 1032424
+    },
+    {
+      "users": 30051,
+      "items": 41373,
+      "pairs_before": 1032424,
+      "pairs_after": 1030383
+    },
+    {
+      "users": 30038,
+      "items": 41145,
+      "pairs_before": 1030383,
+      "pairs_after": 1029389
+    },
+    {
+      "users": 29928,
+      "items": 41137,
+      "pairs_before": 1029389,
+      "pairs_after": 1028665
+    },
+    {
+      "users": 29924,
+      "items": 41059,
+      "pairs_before": 1028665,
+      "pairs_after": 1028355
+    },
+    {
+      "users": 29895,
+      "items": 41052,
+      "pairs_before": 1028355,
+      "pairs_after": 1028010
+    },
+    {
+      "users": 29887,
+      "items": 41020,
+      "pairs_before": 1028010,
+      "pairs_after": 1027851
+    },
+    {
+      "users": 29874,
+      "items": 41015,
+      "pairs_before": 1027851,
+      "pairs_after": 1027680
+    },
+    {
+      "users": 29870,
+      "items": 41000,
+      "pairs_before": 1027680,
+      "pairs_after": 1027563
+    },
+    {
+      "users": 29861,
+      "items": 40996,
+      "pairs_before": 1027563,
+      "pairs_after": 1027491
+    },
+    {
+      "users": 29860,
+      "items": 40989,
+      "pairs_before": 1027491,
+      "pairs_after": 1027473
+    },
+    {
+      "users": 29858,
+      "items": 40989,
+      "pairs_before": 1027473,
+      "pairs_after": 1027464
+    },
+    {
+      "users": 29858,
+      "items": 40988,
+      "pairs_before": 1027464,
+      "pairs_after": 1027464
+    }
+  ],
+  "source_target_exclusion": {
+    "negative_population": 137177550814,
+    "retained_negative_population": 1222583328,
+    "excluded_negative_population": 135954967486,
+    "pooled_candidate_exclusion_fraction": 0.9910875845155035,
+    "query_count": 29858,
+    "mean_query_exclusion_fraction": 0.9680324325559636,
+    "min_query_exclusion_fraction": 0.9679866516615087,
+    "max_query_exclusion_fraction": 0.9687566935424611,
+    "positive_mask_matches_inside_release_grid": true
+  }
+}
