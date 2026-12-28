@@ -139,7 +139,7 @@ def main():
     dest.mkdir(parents=True,exist_ok=True)
     os.environ['REPLAY_EXPERIMENTS']=str(HERE.parent)
     os.environ['MPLBACKEND']='Agg'
-    with tempfile.TemporaryDirectory(dir=dest) as tmp:
+    with tempfile.TemporaryDirectory(dir=dest, ignore_cleanup_errors=True) as tmp:
         work=Path(tmp)
         for name in entries:
             if name.endswith('.py') and '/' not in name:

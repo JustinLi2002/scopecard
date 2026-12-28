@@ -18,7 +18,8 @@ No download, GPU or model is needed. The steps are:
 2. **Separate implementations.** `added/recheck_results.py` recomputes the same results with code of its own and another random seed. `added/recheck_counts.py` derives nDCG@10, MRR@10
    and Recall@10 of the kept queries again from the numbers of documents above each relevant one. `replay.py` derives the shares of each system's list that NanoBEIR keeps.
    `added/recheck_more.py` covers the numbers that were chosen after the results had been read, and repeats the intervals with 20 other seeds.
-3. **Numbers and tables.** The programs that write the numbers of the text and Tables 9 to 16 run again. Their output must be byte-identical.
+3. **Numbers and tables.** The programs that write the numbers of the text and Tables 9 to 16 run again. The tables must be byte-identical. In the number files, decimals may differ by up to
+   1e-12, because `sum` rounds the last digit of some decimals differently before Python 3.12.
 4. **Scope cards.** The 13 cards are checked by ScopeCard and against counts made with other code. With `pyarrow` installed, every field and the Markdown files are compared.
 5. **Figures 2, 3, 4 and 8** are drawn. Other versions of Matplotlib or its fonts change the bytes of a PDF, so a difference there is only reported.
 

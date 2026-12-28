@@ -94,6 +94,11 @@ def analysis(out):
     print(f"ANALYSIS_OK {queries} kept of {everything} queries, {len(systems)} systems, 120 pairs at four stages, {summary['resolved_document_effects']} changes resolved, decisions and histograms equal")
 
 
+def scratch(out):
+    """A folder that is removed at the end. On a network drive the removal can fail, which says nothing about the checks."""
+    return tempfile.TemporaryDirectory(dir=out, ignore_cleanup_errors=True)
+
+
 def workspace(tmp):
     """The part of the supplement that the paper's programs read, in a folder that may be written to."""
     exp = Path(tmp) / 'experiments'
@@ -140,12 +145,12 @@ def recheck(out):
     lists()
     run(HERE / 'added/recheck_results.py', STORED / 'results', expect='RECHECK_OK')
     run(HERE / 'added/recheck_counts.py', STORED / 'export_lists.npz', STORED / 'results', expect='COUNTS_OK')
-    with tempfile.TemporaryDirectory(dir=out) as tmp:
+    with scratch(out) as tmp:
         study = workspace(tmp) / 'retrieval_expansion'
         (study / 'added/recheck_more.json').unlink()
         text = run(study / 'added/recheck_more.py', study / 'stored/results', study / 'stored/export_lists.npz', expect='MORE_OK')
         new = json.loads((study / 'added/recheck_more.json').read_text(encoding='utf8'))
-    assert new == json.loads((HERE / 'added/recheck_more.json').read_text(encoding='utf8')), new
+    same_numbers(new, json.loads((HERE / 'added/recheck_more.json').read_text(encoding='utf8')), 'recheck_more.json')
     run(HERE / 'added/selection.py', STORED / 'export_lists.npz', '--json', out / 'selection.json')
     print('RECHECK_OK results, counts and', re.search(r'MORE_OK (\d+)', text)[1], 'later numbers by separate code; 20 other seeds resolve', new['resolved_smallest'], 'to', new['resolved_largest'], 'changes')
 
@@ -154,8 +159,22 @@ def identical(new, old):
     assert new.read_bytes() == old.read_bytes(), f'{new.name} differs from the stored file'
 
 
+def same_numbers(new, old, name):
+    """Two number files as read from JSON: keys, text and whole numbers must be equal, decimals up to 1e-12. Before Python 3.12, sum() rounds
+    the last digit of some decimals differently. Returns the largest difference, relative above 1."""
+    if isinstance(old, dict):
+        assert isinstance(new, dict) and list(new) == list(old), f'{name}: other keys'
+        return max((same_numbers(new[k], old[k], f'{name}/{k}') for k in old), default=0.)
+    if isinstance(old, list):
+        assert isinstance(new, list) and len(new) == len(old), f'{name}: other length'
+        return max((same_numbers(a, b, f'{name}[{i}]') for i, (a, b) in enumerate(zip(new, old))), default=0.)
+    d = abs(new - old) / max(1, abs(old)) if type(new) is type(old) is float else 0. if type(new) is type(old) and new == old else math.inf
+    assert d <= 1e-12, f'{name}: {new} here, {old} stored'
+    return d
+
+
 def paper(out):
-    with tempfile.TemporaryDirectory(dir=out) as tmp:
+    with scratch(out) as tmp:
         study = workspace(tmp) / 'retrieval_expansion'
         s, x = study / 'stored', study / 'stored/export_lists.npz'
         for n in ('paper_numbers.json', 'paper_tables.json', 'paper_more.json'):
@@ -163,12 +182,13 @@ def paper(out):
         run(study / 'paper_numbers.py', '--results', s / 'results', '--builders', s / 'builders')
         run(study / 'added/paper_tables.py', s, '--tables', out / 'tables')
         run(study / 'added/paper_more.py', s, x)
+        worst = 0.
         for n in ('paper_numbers.json', 'paper_tables.json', 'paper_more.json'):
-            identical(study / n, HERE / n)
+            worst = max(worst, same_numbers(*(json.loads((d / n).read_text(encoding='utf8')) for d in (study, HERE)), n))
             shutil.copyfile(study / n, out / n)
     for t in TABLES:
         identical(out / f'tables/{t}.tex', EXP / f'manuscript/tables_nanobeir/{t}.tex')
-    print(f'PAPER_OK 3 number files and {len(TABLES)} tables byte-identical')
+    print(f'PAPER_OK 3 number files equal, largest difference {worst:.0e}, and {len(TABLES)} tables byte-identical')
 
 
 def cards(out):
@@ -191,7 +211,7 @@ def cards(out):
 
 
 def figures(out):
-    with tempfile.TemporaryDirectory(dir=out) as tmp:
+    with scratch(out) as tmp:
         root = Path(tmp)
         to = root / 'experiments/manuscript/figures'
         to.mkdir(parents=True)
@@ -223,7 +243,7 @@ def gowalla(out):
     w = float(re.search(r'largest residual over 15 pairs: (\S+)', text)[1])
     assert n[0] and o[0] and not n[1] and not o[2] and int(e[0]) - int(e[1]) == 10 and float(e[2]) < 1e-8 and 'BAD' not in text, 'recheck.py found differences'
     print(f'{n[0]} differences and {o[0]} outcomes of pairs recomputed, {e[1]} records of the earlier study found again (all but the ten of its own gate), residual of the mixture {w:.0e}')
-    with tempfile.TemporaryDirectory(dir=out) as tmp:
+    with scratch(out) as tmp:
         exp = Path(tmp) / 'experiments'
         shutil.copytree(EXP / 'scripts', exp / 'scripts', ignore=shutil.ignore_patterns('__pycache__', 'hpc'))
         (exp / 'gowalla_expansion/added').mkdir(parents=True)
