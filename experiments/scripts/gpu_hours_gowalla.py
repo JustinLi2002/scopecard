@@ -1,4 +1,4 @@
-"""GPU-hours of the Gowalla experiment (Appendix H), from stored accounting records only.
+"""GPU-hours of the Gowalla experiment (the compute appendix), from stored accounting records only.
 
 Sources:
   results/compute/sacct_gowalla_20261211.txt  the cluster's accounting for every job of the Gowalla

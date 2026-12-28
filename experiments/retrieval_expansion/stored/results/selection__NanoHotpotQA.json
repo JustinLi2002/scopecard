@@ -1,0 +1,26 @@
+{
+ "dataset": "NanoHotpotQA",
+ "retained": 5090,
+ "documents": 5233329,
+ "top10": {
+  "union": 500,
+  "retained_share": 0.224,
+  "covers_retained": 0.02200392927308448
+ },
+ "top100": {
+  "union": 4953,
+  "retained_share": 0.060165556228548356,
+  "covers_retained": 0.05854616895874263
+ },
+ "top1000": {
+  "union": 48528,
+  "retained_share": 0.016423508077810747,
+  "covers_retained": 0.15658153241650294
+ },
+ "top10000": {
+  "union": 436085,
+  "retained_share": 0.004721556577272779,
+  "covers_retained": 0.40451866404715126
+ },
+ "uniform_share": 0.0009726122703158926
+}

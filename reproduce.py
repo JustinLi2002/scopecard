@@ -616,7 +616,8 @@ def main():
     if os.path.isfile(os.path.join(HERE, 'GOWALLA.md')) and HERE == ROOT:
         tiers.extend(['gowalla', 'joint'])
     tiers.append('ranking')
-    ap.add_argument('--tier', choices=tiers, default='paper')
+    tiers.insert(0, 'nanobeir')
+    ap.add_argument('--tier', choices=tiers, default='nanobeir')
     ap.add_argument('--out', default=os.path.join(HERE, 'repro_out'))
     ap.add_argument('--fetch', action='store_true', help='download missing inputs from their recorded sources')
     ap.add_argument('--keep-going', action='store_true', help='run the remaining steps after a failure; the run still fails')
@@ -631,8 +632,16 @@ def main():
     def replay_ranking(name, *args):
         script=os.path.join(P4,'ranking_extension','replay_ranking.py')
         return last_line(R.run(name,['-E','-P',script,os.path.join(out,name),*args]))
-    if a.tier in ('ranking','all'):
-        R.step('ranking: COCO, MRR margins, paired controls and Figure 4',lambda:replay_ranking('ranking'))
+    def replay(step):
+        script = os.path.join(P4, 'retrieval_expansion', 'replay.py')
+        return last_line(R.run('replay_' + step, ['-E', '-P', script, step, os.path.join(out, 'replay')]))
+    if a.tier in ('nanobeir', 'all'):
+        for step, what in (('analysis', 'prespecified analysis from per-query scores'), ('recheck', 'separate implementations'), ('paper', 'numbers and Tables 9 to 16'), ('cards', '13 scope cards')):
+            R.step('nanobeir: ' + what, lambda step=step: replay(step))
+    if a.tier in ('ranking', 'all'):
+        R.step('ranking: COCO, histogram bounds and paired controls', lambda: replay_ranking('ranking'))
+    if a.tier in ('nanobeir', 'ranking', 'all'):
+        R.step('figures: 2, 3, 4 and 8', lambda: replay('figures'))
     if a.tier == 'quick':
         tier_quick(R)
     if a.tier in ('paper', 'all'):
@@ -648,6 +657,7 @@ def main():
             return last_line(R.run('joint_auc', ['-E', '-P', os.path.join(SCRIPTS, 'joint_auc.py'),
                                 os.path.join(out, 'joint_auc'), '--verify', os.path.join(RESULTS, 'joint_auc')]))
         R.step('joint: simultaneous primary AUC intervals', joint)
+        R.step('joint: six models on Gowalla, Tables 33 to 40', lambda: replay('gowalla'))
     if a.tier in ('cards', 'all'):
         tier_cards(R, a.fetch)
     if a.tier == 'memory':

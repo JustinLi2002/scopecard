@@ -1,0 +1,66 @@
+system dataset ours published difference
+mpnet SciFact 65.57 65.57 -0.00
+mpnet NFCorpus 33.29 33.29 -0.00
+mpnet ArguAna 46.54 46.52 +0.02
+mpnet FiQA2018 49.94 49.96 -0.02
+e5-base SciFact 71.96 71.94 +0.02
+e5-base NFCorpus 35.40 35.39 +0.01
+e5-base ArguAna 44.59 44.57 +0.02
+e5-base FiQA2018 39.86 39.88 -0.02
+e5-large SciFact 72.22 72.24 -0.02
+e5-large NFCorpus 37.19 37.13 +0.06
+e5-large ArguAna 46.43 46.43 -0.00
+e5-large FiQA2018 41.11 41.14 -0.03
+bge-base SciFact 74.04 74.34 -0.30
+bge-base NFCorpus 37.33 37.37 -0.04
+bge-base ArguAna 63.75 63.75 +0.00
+bge-base FiQA2018 40.63 40.65 -0.02
+bge-large SciFact 74.61 74.64 -0.03
+bge-large NFCorpus 38.13 38.06 +0.07
+bge-large ArguAna 64.55 64.52 +0.03
+bge-large FiQA2018 45.03 45.02 +0.01
+bge-m3 SciFact 64.15 64.37 -0.22
+bge-m3 NFCorpus 31.67 31.41 +0.26
+bge-m3 ArguAna 54.02 54.04 -0.02
+bge-m3 FiQA2018 41.14 None 
+mxbai-large SciFact 73.89 73.92 -0.03
+mxbai-large NFCorpus 38.64 38.67 -0.03
+mxbai-large ArguAna 65.46 65.47 -0.01
+mxbai-large FiQA2018 45.31 45.27 +0.04
+gte-base SciFact 76.83 76.77 +0.06
+gte-base NFCorpus 35.91 35.88 +0.03
+gte-base ArguAna 63.65 63.49 +0.16
+gte-base FiQA2018 48.68 48.65 +0.03
+gte-large SciFact 82.69 82.43 +0.26
+gte-large NFCorpus 37.02 36.95 +0.07
+gte-large ArguAna 72.05 72.11 -0.06
+gte-large FiQA2018 62.89 63.23 -0.34
+nomic SciFact 70.32 70.28 +0.04
+nomic NFCorpus 34.60 34.67 -0.07
+nomic ArguAna 48.21 52.02 -3.81  CHECK
+nomic FiQA2018 37.45 37.46 -0.01
+HELD nomic
+arctic-l SciFact 70.59 70.9 -0.31
+arctic-l NFCorpus 35.31 35.08 +0.23
+arctic-l ArguAna 59.15 59.11 +0.04
+arctic-l FiQA2018 45.45 45.35 +0.10
+qwen3-0.6b SciFact 70.01 69.72 +0.29
+qwen3-0.6b NFCorpus 36.16 36.71 -0.55
+qwen3-0.6b ArguAna 69.19 70.97 -1.78  CHECK
+qwen3-0.6b FiQA2018 47.03 46.61 +0.42
+HELD qwen3-0.6b
+qwen3-4b SciFact 78.24 78.33 -0.09
+qwen3-4b NFCorpus 41.00 41.1 -0.10
+qwen3-4b ArguAna 74.77 75.64 -0.87
+qwen3-4b FiQA2018 61.61 62.65 -1.04  CHECK
+HELD qwen3-4b
+qwen3-8b SciFact 78.39 78.46 -0.07
+qwen3-8b NFCorpus 41.37 41.45 -0.08
+qwen3-8b ArguAna 76.48 76.85 -0.37
+qwen3-8b FiQA2018 64.56 64.57 -0.01
+e5-mistral SciFact 29.90 76.42 -46.52  CHECK
+e5-mistral NFCorpus 16.01 38.58 -22.57  CHECK
+e5-mistral ArguAna 24.94 61.65 -36.71  CHECK
+e5-mistral FiQA2018 11.81 56.81 -45.00  CHECK
+HELD e5-mistral
+systems to explain: 4

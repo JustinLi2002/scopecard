@@ -1,0 +1,59 @@
+{
+ "builders": [
+  "bm25",
+  "gte-large"
+ ],
+ "contrast": {
+  "builders": {
+   "estimate": -1.7091508901602102,
+   "lo": -2.577546491887619,
+   "hi": -0.8255710706210024
+  },
+  "bm25": {
+   "estimate": -5.706223952652163,
+   "lo": -7.232518301968823,
+   "hi": -4.196354151120383
+  },
+  "gte-large": {
+   "estimate": 2.287922172331743,
+   "lo": 1.4392883980240332,
+   "hi": 3.13383178700163
+  }
+ },
+ "contrast_released_to_full": {
+  "builders": {
+   "estimate": -2.8861834918876177
+  },
+  "bm25": {
+   "estimate": -6.53966295953105
+  },
+  "gte-large": {
+   "estimate": 0.7672959757558147
+  }
+ },
+ "pairs_by_builders": {
+  "0": {
+   "median": 0.815407,
+   "pairs": 91,
+   "resolved": 8,
+   "order_changes": 0
+  },
+  "1": {
+   "median": 3.997075,
+   "pairs": 28,
+   "resolved": 21,
+   "order_changes": 0
+  },
+  "2": {
+   "median": 7.99415,
+   "pairs": 1,
+   "resolved": 1,
+   "order_changes": 0
+  }
+ },
+ "best_rule": {
+  "lists": "gte-large",
+  "depth": 200,
+  "mean_jaccard": 0.25873101903611784
+ }
+}

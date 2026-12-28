@@ -1,0 +1,26 @@
+{
+ "dataset": "NanoFEVER",
+ "retained": 4996,
+ "documents": 5416568,
+ "top10": {
+  "union": 500,
+  "retained_share": 0.176,
+  "covers_retained": 0.017614091273018415
+ },
+ "top100": {
+  "union": 4994,
+  "retained_share": 0.062474969963956746,
+  "covers_retained": 0.06244995996797438
+ },
+ "top1000": {
+  "union": 49610,
+  "retained_share": 0.018201975408183833,
+  "covers_retained": 0.18074459567654122
+ },
+ "top10000": {
+  "union": 467389,
+  "retained_share": 0.004146439047559955,
+  "covers_retained": 0.38791032826261007
+ },
+ "uniform_share": 0.0009223552625943217
+}

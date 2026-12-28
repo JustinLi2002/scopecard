@@ -1,0 +1,195 @@
+{
+ "benchmark": {
+  "documents": 5046,
+  "files_sha256": {
+   "corpus/train-00000-of-00001.parquet": "d58cbcea8c2cfaba79b3da37c1d6ebd0ab6f692ff17c783e832e1bd1a98198f3",
+   "qrels/train-00000-of-00001.parquet": "cad732a7ae59eca75c0a1e00b541bcce1b4e7ede989761363a1d4188a5f33f00",
+   "queries/train-00000-of-00001.parquet": "cd353dbc4baa746dcc5c5278b704a22dfaf2491d22b32a02c142e47be72412e8"
+  },
+  "judgments": 70,
+  "name": "NanoQuoraRetrieval",
+  "queries": 50,
+  "source": {
+   "full": "BeIR/quora@54934c6ffc800b0928b057f047315b5d1a1d71d8",
+   "judgments": "BeIR/quora-qrels@7906857d63e4b4d41fd16c954c929c3ff3c580d9",
+   "release": "zeta-alpha-ai/NanoQuoraRetrieval@2ab2d73e6c862026282808b913a34f4136928545",
+   "split": "test"
+  }
+ },
+ "comparison": null,
+ "counted": "the 10,000 test queries of BEIR Quora",
+ "depth_profile": {
+  "by_depth": [
+   {
+    "depth_from": 1,
+    "depth_to": 1,
+    "excluded_share": 0.994801,
+    "units": 7694
+   },
+   {
+    "depth_from": 2,
+    "depth_to": 2,
+    "excluded_share": 0.996329,
+    "units": 1362
+   },
+   {
+    "depth_from": 3,
+    "depth_to": 4,
+    "excluded_share": 0.994889,
+    "units": 587
+   },
+   {
+    "depth_from": 5,
+    "depth_to": 9,
+    "excluded_share": 0.992593,
+    "units": 270
+   },
+   {
+    "depth_from": 10,
+    "depth_to": 19,
+    "excluded_share": 1.0,
+    "units": 66
+   },
+   {
+    "depth_from": 20,
+    "depth_to": 49,
+    "excluded_share": 1.0,
+    "units": 18
+   },
+   {
+    "depth_from": 50,
+    "depth_to": 99,
+    "excluded_share": 1.0,
+    "units": 3
+   }
+  ],
+  "excluded_depth_quantiles": {
+   "10": 1.0,
+   "25": 1.0,
+   "50": 1.0,
+   "75": 1.0,
+   "90": 2.0
+  },
+  "included_depth_quantiles": {
+   "10": 1.0,
+   "25": 1.0,
+   "50": 1.0,
+   "75": 1.0,
+   "90": 2.1
+  }
+ },
+ "derived_scope": null,
+ "exclusion": {
+  "W": 0.995,
+  "documents": {
+   "W": 0.990351,
+   "excluded": 517885,
+   "included": 5046,
+   "units": 522931
+  },
+  "excluded": 9950,
+  "included": 50,
+  "per_query": {
+   "W_bar": 0.990353,
+   "W_q": {
+    "max": 0.990362,
+    "median": 0.990352,
+    "min": 0.990352
+   },
+   "protocol": "ranking of the full collection for a query of the release: its candidates are the documents not judged relevant for it, without one that has the query's own id, which BEIR's evaluation never returns",
+   "queries": 50,
+   "queries_without_candidates": 0,
+   "queries_without_excluded": 0,
+   "queries_without_kept": 0
+  },
+  "units": 10000,
+  "within_query": {
+   "by_grade": {
+    "1": 70
+   },
+   "corpus_size": 5046,
+   "evaluated_queries": 50,
+   "judged_per_query": {
+    "max": 6.0,
+    "median": 1.0,
+    "min": 1.0
+   },
+   "judgments": 70,
+   "relevant_grade": 1,
+   "relevant_per_query": {
+    "max": 6.0,
+    "median": 1.0,
+    "min": 1.0
+   },
+   "unjudged_share": {
+    "max": 0.999802,
+    "median": 0.999802,
+    "min": 0.998811
+   }
+  }
+ },
+ "hygiene": {
+  "judgments": {
+   "queries_equal": 50,
+   "relevant_left_out": 0,
+   "relevant_not_in_full": 0
+  },
+  "shared_ids": {
+   "document_in_release": 0,
+   "judged_relevant": 0,
+   "judged_relevant_kept": 0,
+   "queries_kept": 0,
+   "queries_of_full": 0,
+   "same_text": 0
+  },
+  "texts": {
+   "characters_corrected": 0,
+   "documents": 5046,
+   "equal": 5046,
+   "other": 0,
+   "queries": 50,
+   "queries_equal": 50,
+   "title_left_out": 0,
+   "with_title_in_full": 0
+  }
+ },
+ "inputs": {},
+ "mapping": {
+  "ambiguous_ids": 0,
+  "ambiguous_triples": 0,
+  "mapped_ids": 5096,
+  "matched_triples": 0,
+  "merged_examples": {},
+  "merged_ids": 0,
+  "release_ids": 5096,
+  "release_triples": 0,
+  "route": "direct",
+  "unmapped_examples": [],
+  "unmapped_ids": 0,
+  "unmatched_examples": [],
+  "unmatched_triples": 0
+ },
+ "notes": "Universe = the evaluation queries of the full collection with at least one document judged relevant, and all its documents. Release = the queries and documents of NanoBEIR. Two excluded shares are given: W for the queries, and one for the documents (exclusion.documents.W). The candidates of a query are the documents not judged relevant for it, without one that has the query's own id, which BEIR's evaluation never returns. The depth of a query is its number of documents judged relevant. NanoBEIR is scored with top-k metrics such as nDCG@10, which are not linear in the candidate mix, so no break-even is given for a difference measured on it. Its author describes the selection as 50 random queries per collection and up to 200 negatives per query, found with BM25 and gte-large (Câmara 2024). This audit does not check that.",
+ "rule_check": null,
+ "rule_diagnosis": null,
+ "schema": "scopecard/0.3",
+ "scope_statement": "Comparisons on NanoQuoraRetrieval license claims about the queries it can evaluate, which leave out 99.5% of the 10,000 test queries of BEIR Quora. Each query is ranked against 5,046 of the 522,931 documents of the full collection, which leaves out 99.0% of them. Within each evaluated query, 99.8811% to 99.9802% of the 5,046 documents are unjudged and count as non-relevant.",
+ "support": {
+  "basis": "NanoBEIR is evaluated by ranking all of its own documents for each of its own queries, so a query or document of the full collection that is absent from the release is never evaluated.",
+  "candidates": "the queries of the release; for each of them, every document of the release",
+  "structural": true
+ },
+ "task": "query_level",
+ "tool_version": "0.0.2",
+ "universe": {
+  "documents": 522931,
+  "fingerprint": "sha256:c4bdb3f4016972e699a500334d089d2ddda278e3b94165d4c9baee15fe21d34b",
+  "name": "BEIR Quora",
+  "pairs": 15675,
+  "queries": 10000,
+  "repeated_document_ids": 0,
+  "units": 532931,
+  "version": "BeIR/quora@54934c6ffc800b0928b057f047315b5d1a1d71d8, BeIR/quora-qrels@7906857d63e4b4d41fd16c954c929c3ff3c580d9 (test)"
+ },
+ "warnings": []
+}

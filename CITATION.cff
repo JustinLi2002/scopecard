@@ -7,7 +7,7 @@ authors:
   - family-names: "Li"
     given-names: "Justin"
     affiliation: "Center for Biomedical Informatics & Genomics, Tulane University School of Medicine, Tulane University"
-version: "0.2.0"
+version: "0.3.0"
 license:
   - MIT
   - CC-BY-4.0

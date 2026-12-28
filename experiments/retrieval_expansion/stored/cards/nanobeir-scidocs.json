@@ -1,0 +1,173 @@
+{
+ "benchmark": {
+  "documents": 2210,
+  "files_sha256": {
+   "corpus/train-00000-of-00001.parquet": "549175725f66075c8815e3fff8b30477d45fd38b251b8041523c46fe649a1e5a",
+   "qrels/train-00000-of-00001.parquet": "e7cb52e464f40a0f64b79bc7c74dd5f138713986e35eb9dfab536e29e4eba801",
+   "queries/train-00000-of-00001.parquet": "887ec8b87145f41a7ae53d7cd42b7fbbccbcacf897513b75db74bad434440fc3"
+  },
+  "judgments": 244,
+  "name": "NanoSCIDOCS",
+  "queries": 50,
+  "source": {
+   "full": "BeIR/scidocs@acebceec772628c6679d76d6cff30ad517d17f4e",
+   "judgments": "BeIR/scidocs-qrels@735ea1048e37b1ebce14c6dc3d33a5edaf66d3dc",
+   "release": "zeta-alpha-ai/NanoSCIDOCS@484eb90549fc3f0b9c42b3551e80ceb999515537",
+   "split": "test"
+  }
+ },
+ "comparison": null,
+ "counted": "the 1,000 test queries of BEIR SCIDOCS",
+ "depth_profile": {
+  "by_depth": [
+   {
+    "depth_from": 2,
+    "depth_to": 2,
+    "excluded_share": 1.0,
+    "units": 1
+   },
+   {
+    "depth_from": 3,
+    "depth_to": 4,
+    "excluded_share": 0.915254,
+    "units": 59
+   },
+   {
+    "depth_from": 5,
+    "depth_to": 9,
+    "excluded_share": 0.952128,
+    "units": 940
+   }
+  ],
+  "excluded_depth_quantiles": {
+   "10": 5.0,
+   "25": 5.0,
+   "50": 5.0,
+   "75": 5.0,
+   "90": 5.0
+  },
+  "included_depth_quantiles": {
+   "10": 4.9,
+   "25": 5.0,
+   "50": 5.0,
+   "75": 5.0,
+   "90": 5.0
+  }
+ },
+ "derived_scope": null,
+ "exclusion": {
+  "W": 0.95,
+  "documents": {
+   "W": 0.913864,
+   "excluded": 23447,
+   "included": 2210,
+   "units": 25657
+  },
+  "excluded": 950,
+  "included": 50,
+  "per_query": {
+   "W_bar": 0.914038,
+   "W_q": {
+    "max": 0.914042,
+    "median": 0.914042,
+    "min": 0.913971
+   },
+   "protocol": "ranking of the full collection for a query of the release: its candidates are the documents not judged relevant for it, without one that has the query's own id, which BEIR's evaluation never returns",
+   "queries": 50,
+   "queries_without_candidates": 0,
+   "queries_without_excluded": 0,
+   "queries_without_kept": 0
+  },
+  "units": 1000,
+  "within_query": {
+   "by_grade": {
+    "1": 244
+   },
+   "corpus_size": 2210,
+   "evaluated_queries": 50,
+   "judged_per_query": {
+    "max": 5.0,
+    "median": 5.0,
+    "min": 3.0
+   },
+   "judgments": 244,
+   "relevant_grade": 1,
+   "relevant_per_query": {
+    "max": 5.0,
+    "median": 5.0,
+    "min": 3.0
+   },
+   "unjudged_share": {
+    "max": 0.998643,
+    "median": 0.997738,
+    "min": 0.997738
+   }
+  }
+ },
+ "hygiene": {
+  "judgments": {
+   "queries_equal": 50,
+   "relevant_left_out": 0,
+   "relevant_not_in_full": 0
+  },
+  "shared_ids": {
+   "document_in_release": 0,
+   "judged_relevant": 0,
+   "judged_relevant_kept": 0,
+   "queries_kept": 0,
+   "queries_of_full": 0,
+   "same_text": 0
+  },
+  "texts": {
+   "characters_corrected": 0,
+   "documents": 2210,
+   "equal": 0,
+   "other": 0,
+   "queries": 50,
+   "queries_equal": 50,
+   "title_left_out": 2210,
+   "with_title_in_full": 2210
+  }
+ },
+ "inputs": {},
+ "mapping": {
+  "ambiguous_ids": 0,
+  "ambiguous_triples": 0,
+  "mapped_ids": 2260,
+  "matched_triples": 0,
+  "merged_examples": {},
+  "merged_ids": 0,
+  "release_ids": 2260,
+  "release_triples": 0,
+  "route": "direct",
+  "unmapped_examples": [],
+  "unmapped_ids": 0,
+  "unmatched_examples": [],
+  "unmatched_triples": 0
+ },
+ "notes": "Universe = the evaluation queries of the full collection with at least one document judged relevant, and all its documents. Release = the queries and documents of NanoBEIR. Two excluded shares are given: W for the queries, and one for the documents (exclusion.documents.W). The candidates of a query are the documents not judged relevant for it, without one that has the query's own id, which BEIR's evaluation never returns. The depth of a query is its number of documents judged relevant. NanoBEIR is scored with top-k metrics such as nDCG@10, which are not linear in the candidate mix, so no break-even is given for a difference measured on it. Its author describes the selection as 50 random queries per collection and up to 200 negatives per query, found with BM25 and gte-large (Câmara 2024). This audit does not check that.",
+ "rule_check": null,
+ "rule_diagnosis": null,
+ "schema": "scopecard/0.3",
+ "scope_statement": "Comparisons on NanoSCIDOCS license claims about the queries it can evaluate, which leave out 95.0% of the 1,000 test queries of BEIR SCIDOCS. Each query is ranked against 2,210 of the 25,657 documents of the full collection, which leaves out 91.4% of them. Within each evaluated query, 99.7738% to 99.8643% of the 2,210 documents are unjudged and count as non-relevant. Caution: All 2,210 kept documents lack the title that BEIR's evaluation puts before the text, so a system reads other input here than on the full collection.",
+ "support": {
+  "basis": "NanoBEIR is evaluated by ranking all of its own documents for each of its own queries, so a query or document of the full collection that is absent from the release is never evaluated.",
+  "candidates": "the queries of the release; for each of them, every document of the release",
+  "structural": true
+ },
+ "task": "query_level",
+ "tool_version": "0.0.2",
+ "universe": {
+  "documents": 25657,
+  "fingerprint": "sha256:934e7a950aa17dfe4a1feb7fb5d3cd3ebaa3bbb8fd5234648d046e713d25da56",
+  "name": "BEIR SCIDOCS",
+  "pairs": 4928,
+  "queries": 1000,
+  "repeated_document_ids": 0,
+  "units": 26657,
+  "version": "BeIR/scidocs@acebceec772628c6679d76d6cff30ad517d17f4e, BeIR/scidocs-qrels@735ea1048e37b1ebce14c6dc3d33a5edaf66d3dc (test)"
+ },
+ "warnings": [
+  "All 2,210 kept documents lack the title that BEIR's evaluation puts before the text, so a system reads other input here than on the full collection."
+ ]
+}

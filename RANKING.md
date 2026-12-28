@@ -1,4 +1,6 @@
-# Ranking replay
+# COCO, histogram bounds and paired controls
+
+NanoBEIR has a guide of its own, [NANOBEIR.md](NANOBEIR.md).
 
 ## Offline checks
 
@@ -8,11 +10,11 @@ Use Python 3.11 or later, NumPy, SciPy and Matplotlib. We tested Python 3.14.3, 
 python reproduce.py --tier ranking --out replay/ranks
 ~~~
 
-The runner checks input hashes, runs the synthetic tests and writes fresh tables, the numeric index and Figure 4 to `replay/ranks/ranking/`. It compares results to the references in `experiments/ranking_extension/results/`. A failed assertion or comparison returns a nonzero status. Table values use an absolute or relative tolerance of 1e-11. Histogram frequencies must agree exactly. Matplotlib versions and fonts may affect PDF bytes, so the runner checks figure inputs and reports any rendering difference separately. Do not use Python optimization flags.
+The runner checks input hashes, runs the synthetic tests and writes fresh tables and the numeric index to `replay/ranks/ranking/`. A second step draws Figures 2, 3, 4 and 8 into `replay/ranks/replay/figures/`. It compares results to the references in `experiments/ranking_extension/results/`. A failed assertion or comparison returns a nonzero status. Table values use an absolute or relative tolerance of 1e-11. Histogram frequencies must agree exactly. Matplotlib versions and fonts may affect PDF bytes, so a rendering difference is only reported. Do not use Python optimization flags.
 
 ## What the archive checks
 
-- The ranking tier replays the ranking analysis and the clustered intervals from reduced data. It checks the WN18RR inputs against 52 archived scorer files during replay. The Gowalla tier also reconstructs the paired user inputs after rebuilding the target from public files. Run `python reproduce.py --tier gowalla --fetch --out replay/gw` for that check. Cached inputs at the paths in inputs.json can replace the download.
+- The ranking tier replays the ranking analysis and the clustered intervals from reduced data. It checks the WN18RR inputs against 52 archived scorer files. The Gowalla tier also reconstructs the paired user inputs after rebuilding the target from public files. Run `python reproduce.py --tier gowalla --fetch --out replay/gw` for that check. Cached inputs at the paths in inputs.json can replace the download.
 - The ranking tier runs independently of the other graph tiers.
 - For WN18RR, `wn_units.npz` contains 6,266 rows per fit. The arrays give strict outrankers and ties on retained and excluded candidates, in that order. Shared arrays give the two capacities, triple cluster, relation and prediction side. The 25 learned fits span five seeds per model. Popularity is excluded from the ten-pair resolution analysis.
 - For Gowalla, `gw_pair.npz` contains the differences between the two- and three-layer fits, averaged over seeds, for 29,858 users. Columns give retained, full and the two endpoints under a size-matched uniform sample. The analysis uses paired user draws. These inputs contain no location histories.
@@ -24,10 +26,10 @@ All relative paths below start in `experiments/ranking_extension/`.
 
 | Evidence | Code and data |
 | --- | --- |
-| Appendix L, order and margin | `bounds.py`, `ablation.py`, `margin_check.py`, `margin_audit.py`, `test_margin_check.py` |
-| Figure 4 and Table 23 | `plot_margin.py`, `results/coco_joint.tsv`, `results/margin_pairs.tsv`, `results/margin_strata.tsv` |
-| Appendix M, Tables 24 and 25 | `coco.py`, `coco_confirm.py`, `coco_replay.py`, `results/coco_scores.tsv`, `results/coco_all.tsv`, `results/coco_identification.tsv`, `results/coco_fits.tsv` |
-| Same-size candidate controls in Appendix N | `units.py`, `controls.py`, `paired.py`, `results/paired_checks.tsv` |
+| Appendix N, order and margin | `bounds.py`, `ablation.py`, `margin_check.py`, `margin_audit.py`, `test_margin_check.py` |
+| Figures 4a and 8, Table 42 | `../manuscript/figures/plot_bands.py`, `results/coco_joint.tsv`, `results/margin_pairs.tsv`, `results/margin_strata.tsv` |
+| Appendix O, Tables 43 and 44 | `coco.py`, `coco_confirm.py`, `coco_replay.py`, `results/coco_scores.tsv`, `results/coco_all.tsv`, `results/coco_identification.tsv`, `results/coco_fits.tsv` |
+| Same-size candidate controls in Appendix P | `units.py`, `controls.py`, `paired.py`, `results/paired_checks.tsv` |
 | Recorded timing and precision checks | `provenance/*_run.json`, `results/coco_fits.tsv`, `results/coco_versions.json` |
 | Numeric index | `paper_numbers.py`, `results/paper_numbers.json` |
 
@@ -54,4 +56,4 @@ The [correction note](experiments/ranking_extension/CORRECTION.md) records a cha
 
 The CPU replay starts from counts. It does not repeat inference, timings or the floating-point spot checks. No media, caption strings, embeddings or pretrained parameters are redistributed. The [protocol](experiments/ranking_extension/COCO_LOCK.md), [source list](experiments/ranking_extension/COCO_PLAN.md) and [execution notes](experiments/ranking_extension/COCO_RUN.md) describe the original run. Six manifests in `provenance/` record dataset and model identifiers, revisions and file hashes. `results/coco_manifest.tsv` also records the original index hash. The protocol copy generalizes a local computing facility reference. COPY_MAP.tsv records the original digest.
 
-For a fresh inference run use a disposable copy of the **extracted archive**, with the dependencies in `results/coco_versions.json`, a compatible GPU and access to the listed public sources under their respective terms. Change into `experiments/ranking_extension/`. Run `python -B coco.py fetch --target NAME` once per source (images, text, clip, openclip, siglip2, qwen). These downloads total about 9 GB. Run `python -B coco.py prepare`. For each checkpoint first use `python -B coco.py smoke --target NAME --device cuda --batch N`, then replace `smoke` with `encode` after checking the output. Batch sizes were 64, 24, 48 and 4 in the order above. Finally run `python -B coco.py report`, `python -B coco_confirm.py` and `python -B check_coco.py`. These upstream commands write into that copy. Compare results with a pristine extraction. GPU precision and software versions can affect near ties.
+For a fresh inference run use a disposable copy of the **complete archive**, with the dependencies in `results/coco_versions.json`, a compatible GPU and access to the listed public sources under their respective terms. Change into `experiments/ranking_extension/`. Run `python -B coco.py fetch --target NAME` once per source (images, text, clip, openclip, siglip2, qwen). These downloads total about 9 GB. Run `python -B coco.py prepare`. For each checkpoint first use `python -B coco.py smoke --target NAME --device cuda --batch N`, then replace `smoke` with `encode` after checking the output. Batch sizes were 64, 24, 48 and 4 in the order above. Finally run `python -B coco.py report`, `python -B coco_confirm.py` and `python -B check_coco.py`. These upstream commands write into that copy. Compare results with a pristine extraction. GPU precision and software versions can affect near ties.

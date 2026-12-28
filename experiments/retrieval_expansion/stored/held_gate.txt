@@ -1,0 +1,66 @@
+== setting: study
+e5-mistral NanoArguAna merged from 1
+e5-mistral NanoFiQA2018 merged from 1
+e5-mistral NanoNFCorpus merged from 1
+e5-mistral NanoSciFact merged from 1
+system dataset ours published difference
+e5-mistral SciFact 76.37 76.42 -0.05
+e5-mistral NFCorpus 38.66 38.58 +0.08
+e5-mistral ArguAna 61.84 61.65 +0.19
+e5-mistral FiQA2018 56.45 56.81 -0.36
+systems to explain: 0
+== setting: published
+e5-mistral NanoArguAna merged from 1
+e5-mistral NanoFiQA2018 merged from 1
+e5-mistral NanoNFCorpus merged from 1
+e5-mistral NanoSciFact merged from 1
+nomic NanoArguAna merged from 1
+qwen3-0.6b NanoArguAna merged from 1
+qwen3-0.6b NanoFiQA2018 merged from 1
+qwen3-0.6b NanoNFCorpus merged from 1
+qwen3-0.6b NanoSciFact merged from 1
+qwen3-4b NanoArguAna merged from 1
+qwen3-4b NanoFiQA2018 merged from 1
+qwen3-4b NanoNFCorpus merged from 1
+qwen3-4b NanoSciFact merged from 1
+system dataset ours published difference
+nomic SciFact 70.32 70.28 +0.04
+nomic NFCorpus 34.60 34.67 -0.07
+nomic ArguAna 52.04 52.02 +0.02
+nomic FiQA2018 37.45 37.46 -0.01
+qwen3-0.6b SciFact 69.86 69.72 +0.14
+qwen3-0.6b NFCorpus 36.34 36.71 -0.37
+qwen3-0.6b ArguAna 70.69 70.97 -0.28
+qwen3-0.6b FiQA2018 47.28 46.61 +0.67
+qwen3-4b SciFact 78.49 78.33 +0.16
+qwen3-4b NFCorpus 41.01 41.1 -0.09
+qwen3-4b ArguAna 75.52 75.64 -0.12
+qwen3-4b FiQA2018 62.08 62.65 -0.57
+e5-mistral SciFact 77.28 76.42 +0.86
+e5-mistral NFCorpus 39.00 38.58 +0.42
+e5-mistral ArguAna 61.52 61.65 -0.13
+e5-mistral FiQA2018 56.87 56.81 +0.06
+systems to explain: 0
+== setting: published_fp16
+qwen3-0.6b NanoArguAna merged from 1
+qwen3-0.6b NanoFiQA2018 merged from 1
+qwen3-0.6b NanoNFCorpus merged from 1
+qwen3-0.6b NanoSciFact merged from 1
+qwen3-4b NanoArguAna merged from 1
+qwen3-4b NanoFiQA2018 merged from 1
+qwen3-4b NanoNFCorpus merged from 1
+qwen3-4b NanoSciFact merged from 1
+system dataset ours published difference
+qwen3-0.6b SciFact 69.86 69.72 +0.14
+qwen3-0.6b NFCorpus 36.32 36.71 -0.39
+qwen3-0.6b ArguAna 70.72 70.97 -0.25
+qwen3-0.6b FiQA2018 47.26 46.61 +0.65
+qwen3-4b SciFact 78.62 78.33 +0.29
+qwen3-4b NFCorpus 41.00 41.1 -0.10
+qwen3-4b ArguAna 75.49 75.64 -0.15
+qwen3-4b FiQA2018 62.14 62.65 -0.51
+systems to explain: 0
+CLEARED nomic
+CLEARED qwen3-0.6b
+CLEARED qwen3-4b
+CLEARED e5-mistral

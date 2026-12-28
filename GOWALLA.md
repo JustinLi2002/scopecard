@@ -1,5 +1,8 @@
 # Reproducing Gowalla
 
+This guide starts with the first four models. [Two more models](#two-more-models)
+were added later.
+
 For the separate exploratory check across model pairs, run
 **`python reproduce.py --tier joint`**. It needs only NumPy and the archived
 scorer outputs. Within each benchmark, a shared set of 10,000 bootstrap draws
@@ -9,7 +12,7 @@ It checks the point estimates against both primary archives, then checks all
 Only the primary configurations enter this analysis. The selected settings
 and nearby-candidate analyses below are outside its scope.
 
-Run the following from the extracted archive. The Gowalla tier uses only
+Run the following from the complete archive. The Gowalla tier uses only
 Python and NumPy. The original cluster analyses used Python 3.11 and NumPy
 1.26.4. The command also works with newer NumPy installed in a local environment.
 
@@ -110,6 +113,33 @@ then train and score E1 and E2. Keep E2 checkpoints for the local degree counts.
 The early scorer checks precede the K = 0 correction recorded in Section 13
 of the design. The formal runs use the corrected scorer. The scripts
 `test_gowalla_toy.py` and `test_gowalla_local.py` include optional PyTorch tests.
+
+## Two more models
+
+SimpleX and BSPM-EM were added later under a design of their own, fixed before either was trained on real data
+(`GOWALLA_EXPANSION_DESIGN.md`, `GOWALLA_EXPANSION_LOCK.md`). The command
+`python reproduce.py --tier joint` also checks this study from its records.
+It recomputes every difference between two models and every outcome from its
+intervals, compares the four earlier models with their own study, and writes
+Tables 33 to 40 and the numbers of the text again, byte for byte.
+
+| Evidence | Files, relative to `experiments/gowalla_expansion/` |
+|---|---|
+| Models, training, scoring and analysis | `more_models.py`, `train_simplex.py`, `fit_bspm.py`, `score_more.py`, `analyze_more.py` |
+| Estimates, intervals, outcomes and simultaneous intervals of 15 pairs | `stored/analysis/` |
+| Settings and checks of every run, reproduction of the published values | `stored/runs/{gate,E1,E2}/` |
+| Tables 33 to 40 | `../manuscript/tables_gowalla6/` from `added/paper_more.py` |
+| Tests, some of them against the official code | `test_more.py`, `added/test_more_gpu.py`, `official/` |
+
+The counts of the two added models for single users take 119 MB and are not
+included. The records hold the values of every model and seed, their
+differences and all intervals. `python -I -B test_more.py` needs PyTorch and,
+for the official BSPM class, SciPy.
+
+`locked_20261222/DESIGN.md` is the design as it was locked. Section 10 of the
+design above logs what changed later. Files from which paths of the cluster were removed have
+other hashes than in the lock. `COPY_MAP.tsv` gives the hash of each original.
+Two scripts named in the lock only moved files to the cluster and are left out.
 
 ## Exploratory retuning
 

@@ -1,0 +1,26 @@
+{
+ "dataset": "NanoClimateFEVER",
+ "retained": 3408,
+ "documents": 5416593,
+ "top10": {
+  "union": 446,
+  "retained_share": 0.26905829596412556,
+  "covers_retained": 0.035211267605633804
+ },
+ "top100": {
+  "union": 3973,
+  "retained_share": 0.10118298514976089,
+  "covers_retained": 0.11795774647887323
+ },
+ "top1000": {
+  "union": 39691,
+  "retained_share": 0.026429165301957623,
+  "covers_retained": 0.3078051643192488
+ },
+ "top10000": {
+  "union": 382993,
+  "retained_share": 0.0056424007749488895,
+  "covers_retained": 0.6340962441314554
+ },
+ "uniform_share": 0.000629177787587142
+}

@@ -1,0 +1,26 @@
+{
+ "dataset": "NanoSciFact",
+ "retained": 2919,
+ "documents": 5183,
+ "top10": {
+  "union": 470,
+  "retained_share": 0.6680851063829787,
+  "covers_retained": 0.10757108598835217
+ },
+ "top100": {
+  "union": 3106,
+  "retained_share": 0.6123631680618158,
+  "covers_retained": 0.6515930113052415
+ },
+ "top1000": {
+  "union": 5176,
+  "retained_share": 0.5631761978361669,
+  "covers_retained": 0.9986296676944159
+ },
+ "top10000": {
+  "union": 5183,
+  "retained_share": 0.5631873432375072,
+  "covers_retained": 1.0
+ },
+ "uniform_share": 0.5631873432375072
+}

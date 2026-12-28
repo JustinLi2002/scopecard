@@ -1,0 +1,26 @@
+{
+ "dataset": "NanoFiQA2018",
+ "retained": 4598,
+ "documents": 57638,
+ "top10": {
+  "union": 489,
+  "retained_share": 0.2903885480572597,
+  "covers_retained": 0.030882992605480643
+ },
+ "top100": {
+  "union": 4546,
+  "retained_share": 0.19841619005719313,
+  "covers_retained": 0.19617224880382775
+ },
+ "top1000": {
+  "union": 28011,
+  "retained_share": 0.11902466888008283,
+  "covers_retained": 0.7250978686385385
+ },
+ "top10000": {
+  "union": 56271,
+  "retained_share": 0.0808053882106236,
+  "covers_retained": 0.9889082209656372
+ },
+ "uniform_share": 0.07977376036642493
+}

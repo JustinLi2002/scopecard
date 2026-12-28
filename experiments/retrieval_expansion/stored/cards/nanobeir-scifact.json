@@ -1,0 +1,179 @@
+{
+ "benchmark": {
+  "documents": 2919,
+  "files_sha256": {
+   "corpus/train-00000-of-00001.parquet": "87a40077e7b19ded49aa582fcc7c936dabd982adc6e4f562a36ec9c08ce6909c",
+   "qrels/train-00000-of-00001.parquet": "e8cd78d051a6a261af067153635e95540642c8bf990767955f4f504d92a7a89d",
+   "queries/train-00000-of-00001.parquet": "85861ef816cafe12520d2aa264a530b187b0a372862005da93baed31bcd7fb44"
+  },
+  "judgments": 56,
+  "name": "NanoSciFact",
+  "queries": 50,
+  "source": {
+   "full": "BeIR/scifact@b3b5335604bf5ee3c4447671af975ea25143d4f5",
+   "judgments": "BeIR/scifact-qrels@2938d17dc3b09882fdb8c12bbbe2e2dc0e75a029",
+   "release": "zeta-alpha-ai/NanoSciFact@309f1d1ae3ae2e092444a8a0c25bed59b82318bc",
+   "split": "test"
+  }
+ },
+ "comparison": null,
+ "counted": "the 300 test queries of BEIR SciFact",
+ "depth_profile": {
+  "by_depth": [
+   {
+    "depth_from": 1,
+    "depth_to": 1,
+    "excluded_share": 0.833935,
+    "units": 277
+   },
+   {
+    "depth_from": 2,
+    "depth_to": 2,
+    "excluded_share": 0.785714,
+    "units": 14
+   },
+   {
+    "depth_from": 3,
+    "depth_to": 4,
+    "excluded_share": 0.857143,
+    "units": 7
+   },
+   {
+    "depth_from": 5,
+    "depth_to": 9,
+    "excluded_share": 1.0,
+    "units": 2
+   }
+  ],
+  "excluded_depth_quantiles": {
+   "10": 1.0,
+   "25": 1.0,
+   "50": 1.0,
+   "75": 1.0,
+   "90": 1.0
+  },
+  "included_depth_quantiles": {
+   "10": 1.0,
+   "25": 1.0,
+   "50": 1.0,
+   "75": 1.0,
+   "90": 1.0
+  }
+ },
+ "derived_scope": null,
+ "exclusion": {
+  "W": 0.833333,
+  "documents": {
+   "W": 0.436813,
+   "excluded": 2264,
+   "included": 2919,
+   "units": 5183
+  },
+  "excluded": 250,
+  "included": 50,
+  "per_query": {
+   "W_bar": 0.436907,
+   "W_q": {
+    "max": 0.43715,
+    "median": 0.436897,
+    "min": 0.436897
+   },
+   "protocol": "ranking of the full collection for a query of the release: its candidates are the documents not judged relevant for it, without one that has the query's own id, which BEIR's evaluation never returns",
+   "queries": 50,
+   "queries_without_candidates": 0,
+   "queries_without_excluded": 0,
+   "queries_without_kept": 0
+  },
+  "units": 300,
+  "within_query": {
+   "by_grade": {
+    "1": 56
+   },
+   "corpus_size": 2919,
+   "evaluated_queries": 50,
+   "judged_per_query": {
+    "max": 4.0,
+    "median": 1.0,
+    "min": 1.0
+   },
+   "judgments": 56,
+   "relevant_grade": 1,
+   "relevant_per_query": {
+    "max": 4.0,
+    "median": 1.0,
+    "min": 1.0
+   },
+   "unjudged_share": {
+    "max": 0.999657,
+    "median": 0.999657,
+    "min": 0.99863
+   }
+  }
+ },
+ "hygiene": {
+  "judgments": {
+   "queries_equal": 50,
+   "relevant_left_out": 0,
+   "relevant_not_in_full": 0
+  },
+  "shared_ids": {
+   "document_in_release": 0,
+   "judged_relevant": 0,
+   "judged_relevant_kept": 0,
+   "queries_kept": 0,
+   "queries_of_full": 0,
+   "same_text": 0
+  },
+  "texts": {
+   "characters_corrected": 0,
+   "documents": 2919,
+   "equal": 0,
+   "other": 0,
+   "queries": 50,
+   "queries_equal": 50,
+   "title_left_out": 2919,
+   "with_title_in_full": 2919
+  }
+ },
+ "inputs": {},
+ "mapping": {
+  "ambiguous_ids": 0,
+  "ambiguous_triples": 0,
+  "mapped_ids": 2969,
+  "matched_triples": 0,
+  "merged_examples": {},
+  "merged_ids": 0,
+  "release_ids": 2969,
+  "release_triples": 0,
+  "route": "direct",
+  "unmapped_examples": [],
+  "unmapped_ids": 0,
+  "unmatched_examples": [],
+  "unmatched_triples": 0
+ },
+ "notes": "Universe = the evaluation queries of the full collection with at least one document judged relevant, and all its documents. Release = the queries and documents of NanoBEIR. Two excluded shares are given: W for the queries, and one for the documents (exclusion.documents.W). The candidates of a query are the documents not judged relevant for it, without one that has the query's own id, which BEIR's evaluation never returns. The depth of a query is its number of documents judged relevant. NanoBEIR is scored with top-k metrics such as nDCG@10, which are not linear in the candidate mix, so no break-even is given for a difference measured on it. Its author describes the selection as 50 random queries per collection and up to 200 negatives per query, found with BM25 and gte-large (Câmara 2024). This audit does not check that.",
+ "rule_check": null,
+ "rule_diagnosis": null,
+ "schema": "scopecard/0.3",
+ "scope_statement": "Comparisons on NanoSciFact license claims about the queries it can evaluate, which leave out 83.3% of the 300 test queries of BEIR SciFact. Each query is ranked against 2,919 of the 5,183 documents of the full collection, which leaves out 43.7% of them. Within each evaluated query, 99.8630% to 99.9657% of the 2,919 documents are unjudged and count as non-relevant. Caution: All 2,919 kept documents lack the title that BEIR's evaluation puts before the text, so a system reads other input here than on the full collection.",
+ "support": {
+  "basis": "NanoBEIR is evaluated by ranking all of its own documents for each of its own queries, so a query or document of the full collection that is absent from the release is never evaluated.",
+  "candidates": "the queries of the release; for each of them, every document of the release",
+  "structural": true
+ },
+ "task": "query_level",
+ "tool_version": "0.0.2",
+ "universe": {
+  "documents": 5183,
+  "fingerprint": "sha256:ca9215da2b81656b9bd8c805c323616f755658a543ffdc958f378479ea8d226f",
+  "name": "BEIR SciFact",
+  "pairs": 339,
+  "queries": 300,
+  "repeated_document_ids": 0,
+  "units": 5483,
+  "version": "BeIR/scifact@b3b5335604bf5ee3c4447671af975ea25143d4f5, BeIR/scifact-qrels@2938d17dc3b09882fdb8c12bbbe2e2dc0e75a029 (test)"
+ },
+ "warnings": [
+  "All 2,919 kept documents lack the title that BEIR's evaluation puts before the text, so a system reads other input here than on the full collection."
+ ]
+}

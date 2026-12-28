@@ -1,0 +1,26 @@
+{
+ "dataset": "NanoSCIDOCS",
+ "retained": 2210,
+ "documents": 25657,
+ "top10": {
+  "union": 496,
+  "retained_share": 0.28024193548387094,
+  "covers_retained": 0.06289592760180995
+ },
+ "top100": {
+  "union": 4510,
+  "retained_share": 0.15388026607538802,
+  "covers_retained": 0.31402714932126696
+ },
+ "top1000": {
+  "union": 21008,
+  "retained_share": 0.08896610814927647,
+  "covers_retained": 0.8457013574660633
+ },
+ "top10000": {
+  "union": 25559,
+  "retained_share": 0.08415822215266638,
+  "covers_retained": 0.9733031674208145
+ },
+ "uniform_share": 0.08613633706201036
+}

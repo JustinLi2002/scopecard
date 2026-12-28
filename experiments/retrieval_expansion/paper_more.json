@@ -1,0 +1,175 @@
+{
+ "pairs": {
+  "bm25": {
+   "pairs": 15,
+   "median": 6.0139,
+   "smallest": 3.23428,
+   "largest": 7.99415,
+   "wider": 15,
+   "resolved": 15,
+   "resolved_wider": 15,
+   "all_median": 6.67394,
+   "all_largest": 8.20141,
+   "all_smallest": 3.5927200000000004,
+   "all_wider": 15,
+   "all_above_1": 15
+  },
+  "other": {
+   "pairs": 105,
+   "median": 0.986938,
+   "smallest": 0.0119109,
+   "largest": 4.75987,
+   "wider": 80,
+   "resolved": 15,
+   "resolved_wider": 15,
+   "all_median": 0.969309,
+   "all_largest": 4.6087,
+   "all_smallest": 0.02979200000000004,
+   "all_wider": 63,
+   "all_above_1": 49
+  },
+  "gte_large": {
+   "pairs": 14,
+   "median": 2.22741,
+   "smallest": 0.914717,
+   "largest": 4.75987,
+   "wider": 12,
+   "resolved": 7,
+   "resolved_wider": 7,
+   "all_median": 0.7064000000000004,
+   "all_largest": 3.7142,
+   "all_smallest": 0.02979200000000004,
+   "all_wider": 10,
+   "all_above_1": 4
+  },
+  "rest": {
+   "pairs": 91,
+   "median": 0.815407,
+   "smallest": 0.0119109,
+   "largest": 3.84515,
+   "wider": 68,
+   "resolved": 8,
+   "resolved_wider": 8,
+   "all_median": 0.9935599999999996,
+   "all_largest": 4.6087,
+   "all_smallest": 0.038966999999999974,
+   "all_wider": 53,
+   "all_above_1": 45
+  }
+ },
+ "order": {
+  "documents": 5,
+  "largest_flipped_on_nano": 1.75963
+ },
+ "decisions_by_pair": {
+  "0_5": {
+   "released_full": 14,
+   "documents": 17
+  },
+  "1": {
+   "released_full": 17,
+   "documents": 13
+  },
+  "2": {
+   "released_full": 11,
+   "documents": 15
+  }
+ },
+ "queries": {
+  "percent": 5,
+  "random_share_median": 0.47725,
+  "below_5": 4
+ },
+ "loss": {
+  "smallest": 10.1906,
+  "largest": 18.1847,
+  "smallest_system": "gte-large",
+  "largest_system": "bm25",
+  "second_largest": 14.9505
+ },
+ "kept_and_loss": {
+  "pearson": -0.9476150684959459,
+  "spearman": -0.9058823529411765,
+  "pearson_other14": -0.8330668131563207,
+  "spearman_other14": -0.8593406593406594
+ },
+ "selection": {
+  "depth": 500,
+  "next_depth": 1000,
+  "msmarco": {
+   "unjudged": 4993,
+   "gte_500": 0.9541357901061486,
+   "bm25_500": 0.21089525335469658,
+   "next_500": 0.480472661726417,
+   "outside_500": 229,
+   "outside_500_in_bm25_100": 2,
+   "kept_first_smallest": 0.164,
+   "kept_first_largest": 0.2096,
+   "kept_1_500": 0.19212,
+   "kept_501_1000": 0.008977596088333133,
+   "per_query_median": 96.0,
+   "per_query_smallest": 85,
+   "per_query_largest": 112
+  },
+  "fiqa": {
+   "unjudged": 4475,
+   "gte_500": 0.994413407821229,
+   "bm25_500": 0.5302793296089385,
+   "next_500": 0.7425698324022346,
+   "outside_500": 25,
+   "outside_500_in_bm25_100": 4,
+   "kept_first_smallest": 0.3288,
+   "kept_first_largest": 0.3652,
+   "kept_1_500": 0.35328,
+   "kept_501_1000": 0.17937381938025,
+   "per_query_median": 172.0,
+   "per_query_smallest": 122,
+   "per_query_largest": 254
+  },
+  "quora": {
+   "unjudged": 4976,
+   "gte_500": 0.9893488745980707,
+   "bm25_500": 0.26808681672025725,
+   "next_500": 0.6097266881028939,
+   "outside_500": 53,
+   "outside_500_in_bm25_100": 3,
+   "kept_first_smallest": 0.196,
+   "kept_first_largest": 0.221,
+   "kept_1_500": 0.2092,
+   "kept_501_1000": 0.016646610509426393,
+   "per_query_median": 103.0,
+   "per_query_smallest": 97,
+   "per_query_largest": 130
+  },
+  "smallest": 0.9541357901061486,
+  "largest": 0.994413407821229,
+  "bm25_smallest": 0.21089525335469658,
+  "bm25_largest": 0.5302793296089385,
+  "next_smallest": 0.480472661726417,
+  "next_largest": 0.7425698324022346,
+  "titled": {
+   "collections": 10,
+   "gte_500_smallest": 0.464466,
+   "gte_500_largest": 0.994421
+  }
+ },
+ "published": {
+  "encoders": 4,
+  "encoders_largest": 0.05310000000000059,
+  "decoders": 4,
+  "decoders_smallest": 0.8770000000000095,
+  "decoders_largest": 2.843499999999999,
+  "decoders_below": 4
+ },
+ "post": {
+  "ours": 63.4065,
+  "theirs": 65.34615384615384,
+  "limit": 3,
+  "within_3": 8,
+  "largest": 13.412299999999998
+ },
+ "limits": {
+  "median": 0.005,
+  "largest": 0.05
+ }
+}

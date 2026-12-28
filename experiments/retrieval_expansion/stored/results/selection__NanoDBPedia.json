@@ -1,0 +1,26 @@
+{
+ "dataset": "NanoDBPedia",
+ "retained": 6045,
+ "documents": 4635922,
+ "top10": {
+  "union": 490,
+  "retained_share": 0.3346938775510204,
+  "covers_retained": 0.027129859387923904
+ },
+ "top100": {
+  "union": 4790,
+  "retained_share": 0.15741127348643005,
+  "covers_retained": 0.12473118279569892
+ },
+ "top1000": {
+  "union": 46609,
+  "retained_share": 0.0405071981806089,
+  "covers_retained": 0.3123242349048801
+ },
+ "top10000": {
+  "union": 427677,
+  "retained_share": 0.008052806206553076,
+  "covers_retained": 0.569727047146402
+ },
+ "uniform_share": 0.0013039477368255981
+}

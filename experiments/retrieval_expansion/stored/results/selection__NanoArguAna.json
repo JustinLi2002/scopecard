@@ -1,0 +1,26 @@
+{
+ "dataset": "NanoArguAna",
+ "retained": 3635,
+ "documents": 8674,
+ "top10": {
+  "union": 470,
+  "retained_share": 0.5212765957446809,
+  "covers_retained": 0.06740027510316368
+ },
+ "top100": {
+  "union": 3533,
+  "retained_share": 0.4896688366827059,
+  "covers_retained": 0.4759284731774415
+ },
+ "top1000": {
+  "union": 8260,
+  "retained_share": 0.4242130750605327,
+  "covers_retained": 0.9639614855570839
+ },
+ "top10000": {
+  "union": 8674,
+  "retained_share": 0.41906848051648604,
+  "covers_retained": 1.0
+ },
+ "uniform_share": 0.41906848051648604
+}

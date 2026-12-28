@@ -1,0 +1,26 @@
+{
+ "dataset": "NanoTouche2020",
+ "retained": 5745,
+ "documents": 382545,
+ "top10": {
+  "union": 490,
+  "retained_share": 0.43673469387755104,
+  "covers_retained": 0.03724978241949521
+ },
+ "top100": {
+  "union": 4865,
+  "retained_share": 0.2221993833504625,
+  "covers_retained": 0.18816362053959965
+ },
+ "top1000": {
+  "union": 43209,
+  "retained_share": 0.08530630192783911,
+  "covers_retained": 0.6416013925152306
+ },
+ "top10000": {
+  "union": 210255,
+  "retained_share": 0.02535017003162826,
+  "covers_retained": 0.927763272410792
+ },
+ "uniform_share": 0.01501784103830922
+}

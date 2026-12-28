@@ -1,0 +1,21 @@
+NVIDIA A100 80GB PCIe, 81920 MiB
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights:   2%|▏         | 4/199 [00:00<00:08, 22.41it/s]
+Loading weights:  48%|████▊     | 96/199 [00:00<00:00, 389.90it/s]
+Loading weights:  72%|███████▏  | 144/199 [00:00<00:00, 416.09it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 407.34it/s]
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights:   3%|▎         | 5/199 [00:00<00:06, 31.92it/s]
+Loading weights:  43%|████▎     | 85/199 [00:00<00:00, 392.79it/s]
+Loading weights:  67%|██████▋   | 133/199 [00:00<00:00, 406.32it/s]
+Loading weights:  89%|████████▉ | 178/199 [00:00<00:00, 412.26it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 393.11it/s]
+78 scores, 1298 rankings of queries, model precision torch.float16, similarity precision torch.float32
+our scores against the saved ones: 0 of 78 differ
+the evaluator's way against its published scores: largest difference 0.0000 points, 0 above 0.01
+our way against the evaluator's way: largest difference 1.0204 points, 8 above 0.01
+our way against the evaluator's vectors with single-precision similarities: largest difference 1.0204 points, 8 above 0.01
+queries with another top 10 than ours: 43 the evaluator's way, 43 with single-precision similarities
+largest score difference that the evaluator's order contradicts: 0.000480; step of half precision between 0.5 and 1: 0.000488

@@ -1,4 +1,4 @@
-"""GPU-hours of the WN18RR experiment per design (Appendix H), from stored accounting records only.
+"""GPU-hours of the WN18RR experiment per design (the compute appendix), from stored accounting records only.
 
 Sources:
   results/compute/sacct_20261028.txt    the cluster's accounting for the six job arrays (sacct -X -P, fetched

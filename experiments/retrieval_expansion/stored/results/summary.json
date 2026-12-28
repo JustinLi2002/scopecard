@@ -1,0 +1,204 @@
+{
+ "datasets": [
+  "NanoMSMARCO",
+  "NanoNQ",
+  "NanoHotpotQA",
+  "NanoFEVER",
+  "NanoClimateFEVER",
+  "NanoDBPedia",
+  "NanoFiQA2018",
+  "NanoNFCorpus",
+  "NanoQuoraRetrieval",
+  "NanoSCIDOCS",
+  "NanoArguAna",
+  "NanoSciFact",
+  "NanoTouche2020"
+ ],
+ "systems": [
+  "bm25",
+  "mpnet",
+  "e5-base",
+  "e5-large",
+  "bge-base",
+  "bge-large",
+  "bge-m3",
+  "mxbai-large",
+  "gte-base",
+  "gte-large",
+  "nomic",
+  "arctic-l",
+  "qwen3-0.6b",
+  "qwen3-4b",
+  "qwen3-8b",
+  "e5-mistral"
+ ],
+ "scores": {
+  "released": {
+   "bm25": 55.51769544354857,
+   "mpnet": 57.582978511879205,
+   "e5-base": 61.034353598566845,
+   "e5-large": 61.603146432613364,
+   "bge-base": 63.75732590832516,
+   "bge-large": 65.93941542613365,
+   "bge-m3": 60.448773780409994,
+   "mxbai-large": 65.70095014034726,
+   "gte-base": 63.94131952489589,
+   "gte-large": 68.23377610168109,
+   "nomic": 61.97755477465852,
+   "arctic-l": 65.29266034903802,
+   "qwen3-0.6b": 64.74304651376264,
+   "qwen3-4b": 68.76745699340636,
+   "qwen3-8b": 70.18832753569048,
+   "e5-mistral": 63.4064831138539
+  },
+  "nano": {
+   "bm25": 56.20441217842027,
+   "mpnet": 57.61319248941344,
+   "e5-base": 62.0707778793305,
+   "e5-large": 62.626362670891574,
+   "bge-base": 65.07876100198399,
+   "bge-large": 66.70266657608937,
+   "bge-m3": 62.939764691338766,
+   "mxbai-large": 66.68683977808817,
+   "gte-base": 65.52901359379777,
+   "gte-large": 68.28268481343929,
+   "nomic": 64.60957158642918,
+   "arctic-l": 66.6971401683819,
+   "qwen3-0.6b": 66.31305467799554,
+   "qwen3-4b": 70.19928064251481,
+   "qwen3-8b": 71.28328677656319,
+   "e5-mistral": 66.54734548814587
+  },
+  "nano_queries_full_corpus": {
+   "bm25": 38.01967698752716,
+   "mpnet": 42.66273721403797,
+   "e5-base": 49.393693141754156,
+   "e5-large": 49.74416606750639,
+   "bge-base": 52.41358711581428,
+   "bge-large": 54.61042194840264,
+   "bge-m3": 49.88671602677718,
+   "mxbai-large": 54.516007714882406,
+   "gte-base": 53.90536964013249,
+   "gte-large": 58.09209574753009,
+   "nomic": 53.02619078402399,
+   "arctic-l": 55.59183386420546,
+   "qwen3-0.6b": 52.97538367073604,
+   "qwen3-4b": 58.20861847302089,
+   "qwen3-8b": 59.42160902540476,
+   "e5-mistral": 53.84156599889218
+  },
+  "full": {
+   "bm25": 37.49883617422073,
+   "mpnet": 43.156836907478606,
+   "e5-base": 49.689460965363075,
+   "e5-large": 50.219287230873455,
+   "bge-base": 52.169217757522226,
+   "bge-large": 53.70698526423349,
+   "bge-m3": 48.9960323439072,
+   "mxbai-large": 53.61312623440858,
+   "gte-base": 53.6873713382057,
+   "gte-large": 57.52187576764011,
+   "nomic": 51.60197121018088,
+   "arctic-l": 54.19447344471696,
+   "qwen3-0.6b": 52.01643533435069,
+   "qwen3-4b": 58.08534904123367,
+   "qwen3-8b": 58.9494512108279,
+   "e5-mistral": 53.58904598312375
+  }
+ },
+ "simultaneous_critical_value": 3.3745634701661302,
+ "resolved_document_effects": 30,
+ "order_changes": 0,
+ "pairs": 120,
+ "best": {
+  "released": "qwen3-8b",
+  "nano": "qwen3-8b",
+  "nano_queries_full_corpus": "qwen3-8b",
+  "full": "qwen3-8b"
+ },
+ "regret_full_points": {
+  "released": 0.0,
+  "nano": 0.0
+ },
+ "opposite_order": {
+  "released": 7,
+  "nano": 7
+ },
+ "largest_opposite_gap": {
+  "released": 1.7596306154513712,
+  "nano": 1.2342936760115464
+ },
+ "counts_against_top_lists": {
+  "NanoMSMARCO": {
+   "differ": 1,
+   "of": 800,
+   "largest": 0.011965169346093318
+  },
+  "NanoNQ": {
+   "differ": 4,
+   "of": 800,
+   "largest": 0.36907024642854247
+  },
+  "NanoHotpotQA": {
+   "differ": 0,
+   "of": 800,
+   "largest": 0.0
+  },
+  "NanoFEVER": {
+   "differ": 2,
+   "of": 800,
+   "largest": 0.030645620126519446
+  },
+  "NanoClimateFEVER": {
+   "differ": 6,
+   "of": 800,
+   "largest": 0.17319681505689122
+  },
+  "NanoDBPedia": {
+   "differ": 4,
+   "of": 800,
+   "largest": 0.0067448486629456406
+  },
+  "NanoFiQA2018": {
+   "differ": 2,
+   "of": 800,
+   "largest": 0.04382375083885143
+  },
+  "NanoNFCorpus": {
+   "differ": 1,
+   "of": 800,
+   "largest": 0.0019267012227289493
+  },
+  "NanoQuoraRetrieval": {
+   "differ": 2,
+   "of": 800,
+   "largest": 0.014863272330364663
+  },
+  "NanoSCIDOCS": {
+   "differ": 0,
+   "of": 800,
+   "largest": 1.1102230246251565e-16
+  },
+  "NanoArguAna": {
+   "differ": 30,
+   "of": 800,
+   "largest": 0.36907024642854247
+  },
+  "NanoSciFact": {
+   "differ": 0,
+   "of": 800,
+   "largest": 2.220446049250313e-16
+  },
+  "NanoTouche2020": {
+   "differ": 19,
+   "of": 784,
+   "largest": 0.11004588314904012
+  }
+ },
+ "queries_with_open_ties": {
+  "bge-base": 1,
+  "bge-m3": 3,
+  "mxbai-large": 1,
+  "gte-large": 3
+ }
+}

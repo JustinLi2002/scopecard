@@ -5,14 +5,18 @@ Licences
 --------
 - Code: MIT (see LICENSE). This covers the package (src/), its tests, the
   browser page (web/), the card-library scripts (library/*.py), the
-  experiment scripts (experiments/scripts/ and experiments/ranking_extension/),
-  reproduce.py and reproduce_gowalla.py.
+  experiment scripts (experiments/scripts/, experiments/ranking_extension/,
+  experiments/retrieval_expansion/, experiments/gowalla_expansion/ without
+  official/, and experiments/manuscript/), reproduce.py and
+  reproduce_gowalla.py.
 - Data written by this project: Creative Commons Attribution 4.0
   International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/.
   This covers the scope cards (library/cards/, examples/), the card-library
   entries (library/entries/), the card schema (library/schema/), the pilot
   coding table (experiments/pilot_decidability.tsv) and the stored experiment
-  outputs (experiments/results/ and experiments/ranking_extension/results/).
+  outputs (experiments/results/, experiments/ranking_extension/results/ and
+  the stored/ folders of experiments/retrieval_expansion/ and
+  experiments/gowalla_expansion/).
 
 Third-party material
 --------------------
@@ -63,6 +67,21 @@ Third-party material
   reproduce.py checks each copy against the SHA-256 hashes in inputs.json.
   The scope cards hold counts and identifiers computed from these sources,
   not the sources themselves.
+
+- BEIR and NanoBEIR. Neither the collections nor any of their texts are
+  redistributed. The stored outputs hold scores, ranks, counts and row numbers.
+  download.py fetches both from Hugging Face at the revisions in
+  experiments/retrieval_expansion/dataset_revisions.json, under the terms of
+  their providers. Model weights are not redistributed either.
+
+- Published scores (experiments/retrieval_expansion/published_*). Copied from
+  the papers, model cards and the blog post named in the note beside each file.
+
+- SimpleX and BSPM. experiments/gowalla_expansion/official/ holds the files of
+  the two official implementations that the tests run, unchanged, with their
+  licences: SimpleX under the Apache License 2.0
+  (official/simplex/LICENSE), BSPM under the MIT License
+  (official/bspm/repo_LICENSE). SOURCES.json gives repositories and commits.
 
 - COCO images and captions, pretrained parameters and embeddings are
   obtained separately from their providers. This archive includes ranks,

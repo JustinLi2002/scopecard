@@ -1,4 +1,4 @@
-"""Offline checks for Figure 4, Tables 23-25 and Appendices L-N."""
+"""Offline checks behind Figures 4a and 8, Tables 42 to 44 and Appendices N to P."""
 import csv
 import hashlib
 import json
@@ -80,7 +80,7 @@ def run(work, extra):
         print('Rebuilt the paired control from Gowalla scores for all 29,858 users.')
         return
     import case_sensitivity, ablation, coco, coco_confirm, coco_histograms, coco_replay, margin_audit
-    import paired, paper_numbers, plot_margin, release_check
+    import paired, paper_numbers, release_check
     for p in ['original_siglip2.npz','wn_units.npz','gw_pair.npz','coco_manifest.tsv','coco_fits.tsv','gw_contrasts.tsv']:
         shutil.copyfile(REF/p,OUT/p)
     shutil.copytree(REF/'coco_counts', OUT/'coco_counts')
@@ -127,10 +127,7 @@ def run(work, extra):
     data=paper_numbers.results()
     (OUT/'paper_numbers.json').write_text(json.dumps(data,indent=2,sort_keys=True)+'\n',encoding='utf8')
     compare(OUT,['paper_numbers.json'])
-    plot_margin.main()
-    assert (OUT/'margin_paper.pdf').read_bytes().startswith(b'%PDF-')
-    print('Figure 4 byte match in this environment:',digest(OUT/'margin_paper.pdf')==digest(REF/'margin_paper.pdf'))
-    print('Verified Figure 4 inputs, 462 comparisons, 120 sensitivity rows and',len(data),'derived quantities.')
+    print('Verified the inputs of Figures 4a and 8, 462 comparisons, 120 sensitivity rows and',len(data),'derived quantities.')
 
 
 def main():

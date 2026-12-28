@@ -1,0 +1,26 @@
+{
+ "dataset": "NanoQuoraRetrieval",
+ "retained": 5046,
+ "documents": 522931,
+ "top10": {
+  "union": 500,
+  "retained_share": 0.26,
+  "covers_retained": 0.025762980578676178
+ },
+ "top100": {
+  "union": 4985,
+  "retained_share": 0.11514543630892678,
+  "covers_retained": 0.11375346809353944
+ },
+ "top1000": {
+  "union": 47329,
+  "retained_share": 0.039658560290730845,
+  "covers_retained": 0.37197780420134763
+ },
+ "top10000": {
+  "union": 268571,
+  "retained_share": 0.014491512486456096,
+  "covers_retained": 0.7713040031708284
+ },
+ "uniform_share": 0.009649456620471918
+}

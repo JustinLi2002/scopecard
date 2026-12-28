@@ -1,0 +1,14 @@
+dataset	nano_base	nano_tuned	full_base	full_tuned
+NanoArguAna	59.9	65.8	61.882	65.623
+NanoClimateFEVER	42.5	42.3	38.349	42.047
+NanoDBPedia	71.8	72.8	48.895	51.202
+NanoFEVER	94.9	96.2	87.841	92.438
+NanoFiQA2018	60.3	61.0	56.593	58.781
+NanoHotpotQA	85.6	89.9	75.721	79.449
+NanoMSMARCO	66.1	70.1	43.056	44.181
+NanoNFCorpus	33.0	39.4	38.615	40.463
+NanoNQ	75.4	83.1	63.535	70.518
+NanoQuoraRetrieval	94.1	95.8	89.605	89.885
+NanoSCIDOCS	35.4	41.3	16.296	20.860
+NanoSciFact	78.0	79.8	76.414	77.377
+NanoTouche2020	52.5	54.0	26.394	27.096

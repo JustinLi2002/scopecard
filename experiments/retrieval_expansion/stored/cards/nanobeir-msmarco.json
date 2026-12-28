@@ -1,0 +1,173 @@
+{
+ "benchmark": {
+  "documents": 5043,
+  "files_sha256": {
+   "corpus/train-00000-of-00001.parquet": "98a9e3acf124ede0af69e2691843321568a653207c615d648c3f79e8b92b8c2f",
+   "qrels/train-00000-of-00001.parquet": "e804d7e5f0e90c9c06fd8d187fa6989efb9e041eef0000cd732928ca04b1174e",
+   "queries/train-00000-of-00001.parquet": "c61105bc59b5b7dfef6c03cdee008ff6b6ddba0c4f13d3f09807689ddb8efebd"
+  },
+  "judgments": 50,
+  "name": "NanoMSMARCO",
+  "queries": 50,
+  "source": {
+   "full": "BeIR/msmarco@a918e0d11a77ed33f42f29d98340b655593b96ad",
+   "judgments": "BeIR/msmarco-qrels@253fbf8a3f8d4a0932b63882b5162bedc84779f5",
+   "release": "zeta-alpha-ai/NanoMSMARCO@7b8ff22f2771dc65ac5b439f222eb19a1f56abda",
+   "split": "dev"
+  }
+ },
+ "comparison": null,
+ "counted": "the 6,980 dev queries of BEIR MSMARCO",
+ "depth_profile": {
+  "by_depth": [
+   {
+    "depth_from": 1,
+    "depth_to": 1,
+    "excluded_share": 0.992413,
+    "units": 6590
+   },
+   {
+    "depth_from": 2,
+    "depth_to": 2,
+    "excluded_share": 1.0,
+    "units": 331
+   },
+   {
+    "depth_from": 3,
+    "depth_to": 4,
+    "excluded_share": 1.0,
+    "units": 59
+   }
+  ],
+  "excluded_depth_quantiles": {
+   "10": 1.0,
+   "25": 1.0,
+   "50": 1.0,
+   "75": 1.0,
+   "90": 1.0
+  },
+  "included_depth_quantiles": {
+   "10": 1.0,
+   "25": 1.0,
+   "50": 1.0,
+   "75": 1.0,
+   "90": 1.0
+  }
+ },
+ "derived_scope": null,
+ "exclusion": {
+  "W": 0.992837,
+  "documents": {
+   "W": 0.99943,
+   "excluded": 8836780,
+   "included": 5043,
+   "units": 8841823
+  },
+  "excluded": 6930,
+  "included": 50,
+  "per_query": {
+   "W_bar": 0.99943,
+   "W_q": {
+    "max": 0.99943,
+    "median": 0.99943,
+    "min": 0.99943
+   },
+   "protocol": "ranking of the full collection for a query of the release: its candidates are the documents not judged relevant for it, without one that has the query's own id, which BEIR's evaluation never returns",
+   "queries": 50,
+   "queries_without_candidates": 0,
+   "queries_without_excluded": 0,
+   "queries_without_kept": 0
+  },
+  "units": 6980,
+  "within_query": {
+   "by_grade": {
+    "1": 50
+   },
+   "corpus_size": 5043,
+   "evaluated_queries": 50,
+   "judged_per_query": {
+    "max": 1.0,
+    "median": 1.0,
+    "min": 1.0
+   },
+   "judgments": 50,
+   "relevant_grade": 1,
+   "relevant_per_query": {
+    "max": 1.0,
+    "median": 1.0,
+    "min": 1.0
+   },
+   "unjudged_share": {
+    "max": 0.999802,
+    "median": 0.999802,
+    "min": 0.999802
+   }
+  }
+ },
+ "hygiene": {
+  "judgments": {
+   "queries_equal": 50,
+   "relevant_left_out": 0,
+   "relevant_not_in_full": 0
+  },
+  "shared_ids": {
+   "document_in_release": 0,
+   "judged_relevant": 0,
+   "judged_relevant_kept": 0,
+   "queries_kept": 50,
+   "queries_of_full": 6980,
+   "same_text": 0
+  },
+  "texts": {
+   "characters_corrected": 1129,
+   "documents": 5043,
+   "equal": 3914,
+   "other": 0,
+   "queries": 50,
+   "queries_equal": 50,
+   "title_left_out": 0,
+   "with_title_in_full": 0
+  }
+ },
+ "inputs": {},
+ "mapping": {
+  "ambiguous_ids": 0,
+  "ambiguous_triples": 0,
+  "mapped_ids": 5093,
+  "matched_triples": 0,
+  "merged_examples": {},
+  "merged_ids": 0,
+  "release_ids": 5093,
+  "release_triples": 0,
+  "route": "direct",
+  "unmapped_examples": [],
+  "unmapped_ids": 0,
+  "unmatched_examples": [],
+  "unmatched_triples": 0
+ },
+ "notes": "Universe = the evaluation queries of the full collection with at least one document judged relevant, and all its documents. Release = the queries and documents of NanoBEIR. Two excluded shares are given: W for the queries, and one for the documents (exclusion.documents.W). The candidates of a query are the documents not judged relevant for it, without one that has the query's own id, which BEIR's evaluation never returns. The depth of a query is its number of documents judged relevant. NanoBEIR is scored with top-k metrics such as nDCG@10, which are not linear in the candidate mix, so no break-even is given for a difference measured on it. Its author describes the selection as 50 random queries per collection and up to 200 negatives per query, found with BM25 and gte-large (Câmara 2024). This audit does not check that.",
+ "rule_check": null,
+ "rule_diagnosis": null,
+ "schema": "scopecard/0.3",
+ "scope_statement": "Comparisons on NanoMSMARCO license claims about the queries it can evaluate, which leave out 99.3% of the 6,980 dev queries of BEIR MSMARCO. Each query is ranked against 5,043 of the 8,841,823 documents of the full collection, which leaves out 99.9% of them. Within each evaluated query, 99.9802% to 99.9802% of the 5,043 documents are unjudged and count as non-relevant. Caution: In 1,129 of the 5,043 kept documents, characters that are garbled in BEIR are correct, so a system reads other input here than on the full collection.",
+ "support": {
+  "basis": "NanoBEIR is evaluated by ranking all of its own documents for each of its own queries, so a query or document of the full collection that is absent from the release is never evaluated.",
+  "candidates": "the queries of the release; for each of them, every document of the release",
+  "structural": true
+ },
+ "task": "query_level",
+ "tool_version": "0.0.2",
+ "universe": {
+  "documents": 8841823,
+  "fingerprint": "sha256:da10400847f7171681bea931fa56d1dcfa4aca64307cad12b04bcb829286dee9",
+  "name": "BEIR MSMARCO",
+  "pairs": 7437,
+  "queries": 6980,
+  "repeated_document_ids": 0,
+  "units": 8848803,
+  "version": "BeIR/msmarco@a918e0d11a77ed33f42f29d98340b655593b96ad, BeIR/msmarco-qrels@253fbf8a3f8d4a0932b63882b5162bedc84779f5 (dev)"
+ },
+ "warnings": [
+  "In 1,129 of the 5,043 kept documents, characters that are garbled in BEIR are correct, so a system reads other input here than on the full collection."
+ ]
+}

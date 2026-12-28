@@ -1,0 +1,167 @@
+{
+ "benchmark": {
+  "documents": 5745,
+  "files_sha256": {
+   "corpus/train-00000-of-00001.parquet": "2733ae6fd21c473ffabe7bffdc4d5780c1ceacfd4b084e208e375363d184cb02",
+   "qrels/train-00000-of-00001.parquet": "7c9399a80c7c0c8c115140d39dc8580d77c9c72289cb13387a34d0ebc40bde87",
+   "queries/train-00000-of-00001.parquet": "0bc4d782e7786cdbac17dbd240ccd034d132de15c0c82a062964b5ddb35ca040"
+  },
+  "judgments": 932,
+  "name": "NanoTouche2020",
+  "queries": 49,
+  "source": {
+   "full": "BeIR/webis-touche2020@7ebed360c2743a0024cb96a404eb89e27c931ebc",
+   "judgments": "BeIR/webis-touche2020-qrels@dea3c4c7339f61c3e1abc42b9bdbf337b115aa97",
+   "release": "zeta-alpha-ai/NanoTouche2020@0d2f26ed8c5ad309f95c7f9499c70a40e140fccd",
+   "split": "test"
+  }
+ },
+ "comparison": null,
+ "counted": "the 49 test queries of BEIR Touché-2020",
+ "depth_profile": {
+  "by_depth": [
+   {
+    "depth_from": 5,
+    "depth_to": 9,
+    "excluded_share": 0.0,
+    "units": 6
+   },
+   {
+    "depth_from": 10,
+    "depth_to": 19,
+    "excluded_share": 0.0,
+    "units": 21
+   },
+   {
+    "depth_from": 20,
+    "depth_to": 49,
+    "excluded_share": 0.0,
+    "units": 22
+   }
+  ],
+  "excluded_depth_quantiles": {},
+  "included_depth_quantiles": {
+   "10": 8.6,
+   "25": 15.0,
+   "50": 19.0,
+   "75": 26.0,
+   "90": 27.2
+  }
+ },
+ "derived_scope": null,
+ "exclusion": {
+  "W": 0.0,
+  "documents": {
+   "W": 0.984982,
+   "excluded": 376800,
+   "included": 5745,
+   "units": 382545
+  },
+  "excluded": 0,
+  "included": 49,
+  "per_query": {
+   "W_bar": 0.985031,
+   "W_q": {
+    "max": 0.985065,
+    "median": 0.985031,
+    "min": 0.984998
+   },
+   "protocol": "ranking of the full collection for a query of the release: its candidates are the documents not judged relevant for it, without one that has the query's own id, which BEIR's evaluation never returns",
+   "queries": 49,
+   "queries_without_candidates": 0,
+   "queries_without_excluded": 0,
+   "queries_without_kept": 0
+  },
+  "units": 49,
+  "within_query": {
+   "by_grade": {
+    "1": 932
+   },
+   "corpus_size": 5745,
+   "evaluated_queries": 49,
+   "judged_per_query": {
+    "max": 32.0,
+    "median": 19.0,
+    "min": 6.0
+   },
+   "judgments": 932,
+   "relevant_grade": 1,
+   "relevant_per_query": {
+    "max": 32.0,
+    "median": 19.0,
+    "min": 6.0
+   },
+   "unjudged_share": {
+    "max": 0.998956,
+    "median": 0.996693,
+    "min": 0.99443
+   }
+  }
+ },
+ "hygiene": {
+  "judgments": {
+   "queries_equal": 49,
+   "relevant_left_out": 0,
+   "relevant_not_in_full": 0
+  },
+  "shared_ids": {
+   "document_in_release": 0,
+   "judged_relevant": 0,
+   "judged_relevant_kept": 0,
+   "queries_kept": 0,
+   "queries_of_full": 0,
+   "same_text": 0
+  },
+  "texts": {
+   "characters_corrected": 0,
+   "documents": 5745,
+   "equal": 0,
+   "other": 0,
+   "queries": 49,
+   "queries_equal": 49,
+   "title_left_out": 5745,
+   "with_title_in_full": 5745
+  }
+ },
+ "inputs": {},
+ "mapping": {
+  "ambiguous_ids": 0,
+  "ambiguous_triples": 0,
+  "mapped_ids": 5794,
+  "matched_triples": 0,
+  "merged_examples": {},
+  "merged_ids": 0,
+  "release_ids": 5794,
+  "release_triples": 0,
+  "route": "direct",
+  "unmapped_examples": [],
+  "unmapped_ids": 0,
+  "unmatched_examples": [],
+  "unmatched_triples": 0
+ },
+ "notes": "Universe = the evaluation queries of the full collection with at least one document judged relevant, and all its documents. Release = the queries and documents of NanoBEIR. Two excluded shares are given: W for the queries, and one for the documents (exclusion.documents.W). The candidates of a query are the documents not judged relevant for it, without one that has the query's own id, which BEIR's evaluation never returns. The depth of a query is its number of documents judged relevant. NanoBEIR is scored with top-k metrics such as nDCG@10, which are not linear in the candidate mix, so no break-even is given for a difference measured on it. Its author describes the selection as 50 random queries per collection and up to 200 negatives per query, found with BM25 and gte-large (Câmara 2024). This audit does not check that.",
+ "rule_check": null,
+ "rule_diagnosis": null,
+ "schema": "scopecard/0.3",
+ "scope_statement": "Comparisons on NanoTouche2020 license claims about the queries it can evaluate, which leave out 0.0% of the 49 test queries of BEIR Touché-2020. Each query is ranked against 5,745 of the 382,545 documents of the full collection, which leaves out 98.5% of them. Within each evaluated query, 99.4430% to 99.8956% of the 5,745 documents are unjudged and count as non-relevant. Caution: All 5,745 kept documents lack the title that BEIR's evaluation puts before the text, so a system reads other input here than on the full collection.",
+ "support": {
+  "basis": "NanoBEIR is evaluated by ranking all of its own documents for each of its own queries, so a query or document of the full collection that is absent from the release is never evaluated.",
+  "candidates": "the queries of the release; for each of them, every document of the release",
+  "structural": true
+ },
+ "task": "query_level",
+ "tool_version": "0.0.2",
+ "universe": {
+  "documents": 382545,
+  "fingerprint": "sha256:1f8aa3b51f08680ed352e09a984dd7aa466bd7de458de302ba3513e522e041c0",
+  "name": "BEIR Touché-2020",
+  "pairs": 932,
+  "queries": 49,
+  "repeated_document_ids": 0,
+  "units": 382594,
+  "version": "BeIR/webis-touche2020@7ebed360c2743a0024cb96a404eb89e27c931ebc, BeIR/webis-touche2020-qrels@dea3c4c7339f61c3e1abc42b9bdbf337b115aa97 (test)"
+ },
+ "warnings": [
+  "All 5,745 kept documents lack the title that BEIR's evaluation puts before the text, so a system reads other input here than on the full collection."
+ ]
+}

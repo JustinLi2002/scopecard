@@ -1,0 +1,11 @@
+{
+ "seeds": 20,
+ "draws": 10000,
+ "resolved_smallest": 28,
+ "resolved_largest": 30,
+ "pairs_that_differ": 2,
+ "times_different": {
+  "arctic-l and qwen3-0.6b": 6,
+  "bm25 and mpnet": 3
+ }
+}

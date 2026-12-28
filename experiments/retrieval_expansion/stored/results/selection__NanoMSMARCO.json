@@ -1,0 +1,26 @@
+{
+ "dataset": "NanoMSMARCO",
+ "retained": 5043,
+ "documents": 8841823,
+ "top10": {
+  "union": 500,
+  "retained_share": 0.174,
+  "covers_retained": 0.017251635930993457
+ },
+ "top100": {
+  "union": 4992,
+  "retained_share": 0.09334935897435898,
+  "covers_retained": 0.0924053142970454
+ },
+ "top1000": {
+  "union": 49394,
+  "retained_share": 0.028626958739927925,
+  "covers_retained": 0.28038865754511205
+ },
+ "top10000": {
+  "union": 438253,
+  "retained_share": 0.00594177335922401,
+  "covers_retained": 0.5163593099345628
+ },
+ "uniform_share": 0.0005703574930192563
+}

@@ -1,0 +1,314 @@
+{
+ "pairs": 15,
+ "new_pairs": 9,
+ "outcomes": {
+  "E2_primary_auc": {
+   "all": {
+    "same_sign": 12,
+    "reversal": 3,
+    "no_longer_resolved": 0,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 14
+   },
+   "new": {
+    "same_sign": 6,
+    "reversal": 3,
+    "no_longer_resolved": 0,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 8
+   }
+  },
+  "E2_S2_auc": {
+   "all": {
+    "same_sign": 15,
+    "reversal": 0,
+    "no_longer_resolved": 0,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 15
+   },
+   "new": {
+    "same_sign": 9,
+    "reversal": 0,
+    "no_longer_resolved": 0,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 9
+   }
+  },
+  "E2_S3_auc": {
+   "all": {
+    "same_sign": 12,
+    "reversal": 3,
+    "no_longer_resolved": 0,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 14
+   },
+   "new": {
+    "same_sign": 6,
+    "reversal": 3,
+    "no_longer_resolved": 0,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 8
+   }
+  },
+  "E2_S1_auc": {
+   "all": {
+    "same_sign": 7,
+    "reversal": 8,
+    "no_longer_resolved": 0,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 9
+   },
+   "new": {
+    "same_sign": 4,
+    "reversal": 5,
+    "no_longer_resolved": 0,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 4
+   }
+  },
+  "E2_S1S2_auc": {
+   "all": {
+    "same_sign": 14,
+    "reversal": 0,
+    "no_longer_resolved": 1,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 10
+   },
+   "new": {
+    "same_sign": 9,
+    "reversal": 0,
+    "no_longer_resolved": 0,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 4
+   }
+  },
+  "E2_S1exact_auc": {
+   "all": {
+    "same_sign": 14,
+    "reversal": 1,
+    "no_longer_resolved": 0,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 8
+   },
+   "new": {
+    "same_sign": 9,
+    "reversal": 0,
+    "no_longer_resolved": 0,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 4
+   }
+  },
+  "E2_primary_recall": {
+   "all": {
+    "same_sign": 14,
+    "reversal": 1,
+    "no_longer_resolved": 0,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 5
+   },
+   "new": {
+    "same_sign": 8,
+    "reversal": 1,
+    "no_longer_resolved": 0,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 2
+   }
+  },
+  "E2_primary_ndcg": {
+   "all": {
+    "same_sign": 14,
+    "reversal": 1,
+    "no_longer_resolved": 0,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 6
+   },
+   "new": {
+    "same_sign": 8,
+    "reversal": 1,
+    "no_longer_resolved": 0,
+    "newly_resolved": 0,
+    "unresolved_in_both": 0,
+    "smaller": 3
+   }
+  }
+ },
+ "auc": {
+  "same_sign_and_smaller": 11,
+  "same_sign_ratio_min": 0.024818604569213015,
+  "same_sign_ratio_max_below_one": 0.7643816779300183,
+  "grows": [
+   "simplex-mf"
+  ],
+  "reversed": [
+   "simplex-lgcn3",
+   "simplex-lgcn2",
+   "bspm-popularity"
+  ],
+  "best_on_O": "lgcn2",
+  "best_on_target": "simplex",
+  "fewest_seeds_that_share_a_reversal": 4,
+  "reversals_with_home_cells": 3,
+  "S3_same_outcome": 15
+ },
+ "near": {
+  "reversed": [
+   "lgcn3-popularity",
+   "lgcn2-popularity",
+   "mf-popularity",
+   "simplex-lgcn3",
+   "simplex-lgcn2",
+   "simplex-popularity",
+   "bspm-mf",
+   "bspm-popularity"
+  ],
+  "still_reversed_in_bins": 0,
+  "still_reversed_at_equal_degree": 0,
+  "fewest_seeds": 4
+ },
+ "recall": {
+  "wider": 8,
+  "narrower": 6,
+  "unresolved": 1,
+  "reversed": [
+   "bspm-mf"
+  ],
+  "wider_pairs": [
+   "lgcn3-lgcn2",
+   "lgcn3-mf",
+   "lgcn2-mf",
+   "simplex-lgcn3",
+   "simplex-lgcn2",
+   "bspm-simplex",
+   "bspm-lgcn3",
+   "bspm-lgcn2"
+  ],
+  "narrower_same_sign": 5
+ },
+ "ndcg": {
+  "wider": 8,
+  "narrower": 7,
+  "unresolved": 0,
+  "reversed": [
+   "bspm-mf"
+  ],
+  "wider_pairs": [
+   "lgcn3-lgcn2",
+   "lgcn3-mf",
+   "lgcn2-mf",
+   "simplex-lgcn3",
+   "simplex-lgcn2",
+   "bspm-simplex",
+   "bspm-lgcn3",
+   "bspm-lgcn2"
+  ],
+  "narrower_same_sign": 6
+ },
+ "exceptions": {
+  "all": 17,
+  "fewer_than_four_seeds": 11,
+  "home_cells": 13,
+  "outcomes": 120,
+  "a_reversal_against_the_same_sign": 0
+ },
+ "auc_against_recall": {
+  "opposite_on_O": 1,
+  "opposite_on_target": 3
+ },
+ "order": {
+  "E1_auc_O": [
+   "simplex",
+   "lgcn3",
+   "lgcn2",
+   "mf",
+   "bspm",
+   "popularity"
+  ],
+  "E2_auc_O": [
+   "lgcn2",
+   "lgcn3",
+   "simplex",
+   "mf",
+   "bspm",
+   "popularity"
+  ],
+  "E2_auc_target": [
+   "simplex",
+   "lgcn2",
+   "lgcn3",
+   "mf",
+   "popularity",
+   "bspm"
+  ],
+  "E1_recall_O": [
+   "bspm",
+   "simplex",
+   "lgcn3",
+   "lgcn2",
+   "mf",
+   "popularity"
+  ],
+  "E2_recall_O": [
+   "lgcn2",
+   "lgcn3",
+   "simplex",
+   "bspm",
+   "mf",
+   "popularity"
+  ],
+  "E2_recall_target": [
+   "lgcn2",
+   "lgcn3",
+   "simplex",
+   "mf",
+   "bspm",
+   "popularity"
+  ]
+ },
+ "joint": {
+  "contrasts": 45,
+  "family_size": 45,
+  "critical_value": 3.01805023,
+  "changes": 15,
+  "reversals": 3,
+  "unresolved": [
+   "simplex-mf/delta_O"
+  ]
+ },
+ "gpu": {
+  "E1": {
+   "hours": 0.8136111111111111,
+   "runs": 6
+  },
+  "E2": {
+   "hours": 6.628611111111111,
+   "runs": 6
+  },
+  "reproduction": {
+   "hours": 0.1461111111111111,
+   "runs": 2
+  },
+  "checks": {
+   "hours": 0.03777777777777778,
+   "runs": 2
+  },
+  "total": {
+   "runs": 16,
+   "hours": 7.626111111111111
+  }
+ }
+}

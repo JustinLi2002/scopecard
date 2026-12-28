@@ -1,0 +1,26 @@
+{
+ "dataset": "NanoNQ",
+ "retained": 5035,
+ "documents": 2681468,
+ "top10": {
+  "union": 497,
+  "retained_share": 0.158953722334004,
+  "covers_retained": 0.015690168818272097
+ },
+ "top100": {
+  "union": 4969,
+  "retained_share": 0.088347756087744,
+  "covers_retained": 0.08718967229394241
+ },
+ "top1000": {
+  "union": 48246,
+  "retained_share": 0.028665588857107325,
+  "covers_retained": 0.2746772591857001
+ },
+ "top10000": {
+  "union": 426632,
+  "retained_share": 0.0065184983779932116,
+  "covers_retained": 0.5523336643495531
+ },
+ "uniform_share": 0.001877702810550042
+}

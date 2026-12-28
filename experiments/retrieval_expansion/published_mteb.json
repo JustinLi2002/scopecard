@@ -1,0 +1,91 @@
+{
+ "mpnet": {
+  "SciFact": 65.57,
+  "NFCorpus": 33.29,
+  "ArguAna": 46.52,
+  "FiQA2018": 49.96
+ },
+ "e5-base": {
+  "SciFact": 71.94,
+  "NFCorpus": 35.39,
+  "ArguAna": 44.57,
+  "FiQA2018": 39.88
+ },
+ "e5-large": {
+  "SciFact": 72.24,
+  "NFCorpus": 37.13,
+  "ArguAna": 46.43,
+  "FiQA2018": 41.14
+ },
+ "bge-base": {
+  "SciFact": 74.34,
+  "NFCorpus": 37.37,
+  "ArguAna": 63.75,
+  "FiQA2018": 40.65
+ },
+ "bge-large": {
+  "SciFact": 74.64,
+  "NFCorpus": 38.06,
+  "ArguAna": 64.52,
+  "FiQA2018": 45.02
+ },
+ "bge-m3": {
+  "SciFact": 64.37,
+  "NFCorpus": 31.41,
+  "ArguAna": 54.04
+ },
+ "mxbai-large": {
+  "SciFact": 73.92,
+  "NFCorpus": 38.67,
+  "ArguAna": 65.47,
+  "FiQA2018": 45.27
+ },
+ "gte-base": {
+  "SciFact": 76.77,
+  "NFCorpus": 35.88,
+  "ArguAna": 63.49,
+  "FiQA2018": 48.65
+ },
+ "gte-large": {
+  "SciFact": 82.43,
+  "NFCorpus": 36.95,
+  "ArguAna": 72.11,
+  "FiQA2018": 63.23
+ },
+ "nomic": {
+  "SciFact": 70.28,
+  "NFCorpus": 34.67,
+  "ArguAna": 52.02,
+  "FiQA2018": 37.46
+ },
+ "arctic-l": {
+  "SciFact": 70.9,
+  "NFCorpus": 35.08,
+  "ArguAna": 59.11,
+  "FiQA2018": 45.35
+ },
+ "qwen3-0.6b": {
+  "SciFact": 69.72,
+  "NFCorpus": 36.71,
+  "ArguAna": 70.97,
+  "FiQA2018": 46.61
+ },
+ "qwen3-4b": {
+  "SciFact": 78.33,
+  "NFCorpus": 41.1,
+  "ArguAna": 75.64,
+  "FiQA2018": 62.65
+ },
+ "qwen3-8b": {
+  "SciFact": 78.46,
+  "NFCorpus": 41.45,
+  "ArguAna": 76.85,
+  "FiQA2018": 64.57
+ },
+ "e5-mistral": {
+  "SciFact": 76.42,
+  "NFCorpus": 38.58,
+  "ArguAna": 61.65,
+  "FiQA2018": 56.81
+ }
+}

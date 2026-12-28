@@ -1,0 +1,203 @@
+{
+ "benchmark": {
+  "documents": 2953,
+  "files_sha256": {
+   "corpus/train-00000-of-00001.parquet": "b8a85ad4fa7b3c8a32dd167db1da9c31201c322e6490f4824a917df2b9de464a",
+   "qrels/train-00000-of-00001.parquet": "8c3063fc746eb2d6da0acdd64f63ac52308404512fca578b4eb37c44088361c2",
+   "queries/train-00000-of-00001.parquet": "ade8b0ee3c98a2ff14eea581b49e4b7ec8d73f5c51207536f0a38de2914c001d"
+  },
+  "judgments": 2518,
+  "name": "NanoNFCorpus",
+  "queries": 50,
+  "source": {
+   "full": "BeIR/nfcorpus@b5026a0e96e8a7ac4f95f482a596389289d46269",
+   "judgments": "BeIR/nfcorpus-qrels@a451b3b26d3ae1358f259c1a3a4dd61fcea35a65",
+   "release": "zeta-alpha-ai/NanoNFCorpus@dd542a7efb9ad2136b9e00768b60fca9038f8156",
+   "split": "test"
+  }
+ },
+ "comparison": null,
+ "counted": "the 323 test queries of BEIR NFCorpus",
+ "depth_profile": {
+  "by_depth": [
+   {
+    "depth_from": 1,
+    "depth_to": 1,
+    "excluded_share": 0.869565,
+    "units": 23
+   },
+   {
+    "depth_from": 2,
+    "depth_to": 2,
+    "excluded_share": 0.913043,
+    "units": 23
+   },
+   {
+    "depth_from": 3,
+    "depth_to": 4,
+    "excluded_share": 0.884615,
+    "units": 26
+   },
+   {
+    "depth_from": 5,
+    "depth_to": 9,
+    "excluded_share": 0.877551,
+    "units": 49
+   },
+   {
+    "depth_from": 10,
+    "depth_to": 19,
+    "excluded_share": 0.842105,
+    "units": 57
+   },
+   {
+    "depth_from": 20,
+    "depth_to": 49,
+    "excluded_share": 0.829268,
+    "units": 82
+   },
+   {
+    "depth_from": 50,
+    "depth_to": 99,
+    "excluded_share": 0.780488,
+    "units": 41
+   },
+   {
+    "depth_from": 100,
+    "depth_to": null,
+    "excluded_share": 0.818182,
+    "units": 22
+   }
+  ],
+  "excluded_depth_quantiles": {
+   "10": 2.0,
+   "25": 5.0,
+   "50": 15.0,
+   "75": 36.0,
+   "90": 64.8
+  },
+  "included_depth_quantiles": {
+   "10": 3.8,
+   "25": 7.25,
+   "50": 23.5,
+   "75": 49.75,
+   "90": 76.4
+  }
+ },
+ "derived_scope": null,
+ "exclusion": {
+  "W": 0.845201,
+  "documents": {
+   "W": 0.187173,
+   "excluded": 680,
+   "included": 2953,
+   "units": 3633
+  },
+  "excluded": 273,
+  "included": 50,
+  "per_query": {
+   "W_bar": 0.189925,
+   "W_q": {
+    "max": 0.214511,
+    "median": 0.188392,
+    "min": 0.187225
+   },
+   "protocol": "ranking of the full collection for a query of the release: its candidates are the documents not judged relevant for it, without one that has the query's own id, which BEIR's evaluation never returns",
+   "queries": 50,
+   "queries_without_candidates": 0,
+   "queries_without_excluded": 0,
+   "queries_without_kept": 0
+  },
+  "units": 323,
+  "within_query": {
+   "by_grade": {
+    "1": 2518
+   },
+   "corpus_size": 2953,
+   "evaluated_queries": 50,
+   "judged_per_query": {
+    "max": 463.0,
+    "median": 23.5,
+    "min": 1.0
+   },
+   "judgments": 2518,
+   "relevant_grade": 1,
+   "relevant_per_query": {
+    "max": 463.0,
+    "median": 23.5,
+    "min": 1.0
+   },
+   "unjudged_share": {
+    "max": 0.999661,
+    "median": 0.992042,
+    "min": 0.84321
+   }
+  }
+ },
+ "hygiene": {
+  "judgments": {
+   "queries_equal": 50,
+   "relevant_left_out": 0,
+   "relevant_not_in_full": 0
+  },
+  "shared_ids": {
+   "document_in_release": 0,
+   "judged_relevant": 0,
+   "judged_relevant_kept": 0,
+   "queries_kept": 0,
+   "queries_of_full": 0,
+   "same_text": 0
+  },
+  "texts": {
+   "characters_corrected": 0,
+   "documents": 2953,
+   "equal": 0,
+   "other": 0,
+   "queries": 50,
+   "queries_equal": 50,
+   "title_left_out": 2953,
+   "with_title_in_full": 2953
+  }
+ },
+ "inputs": {},
+ "mapping": {
+  "ambiguous_ids": 0,
+  "ambiguous_triples": 0,
+  "mapped_ids": 3003,
+  "matched_triples": 0,
+  "merged_examples": {},
+  "merged_ids": 0,
+  "release_ids": 3003,
+  "release_triples": 0,
+  "route": "direct",
+  "unmapped_examples": [],
+  "unmapped_ids": 0,
+  "unmatched_examples": [],
+  "unmatched_triples": 0
+ },
+ "notes": "Universe = the evaluation queries of the full collection with at least one document judged relevant, and all its documents. Release = the queries and documents of NanoBEIR. Two excluded shares are given: W for the queries, and one for the documents (exclusion.documents.W). The candidates of a query are the documents not judged relevant for it, without one that has the query's own id, which BEIR's evaluation never returns. The depth of a query is its number of documents judged relevant. NanoBEIR is scored with top-k metrics such as nDCG@10, which are not linear in the candidate mix, so no break-even is given for a difference measured on it. Its author describes the selection as 50 random queries per collection and up to 200 negatives per query, found with BM25 and gte-large (Câmara 2024). This audit does not check that.",
+ "rule_check": null,
+ "rule_diagnosis": null,
+ "schema": "scopecard/0.3",
+ "scope_statement": "Comparisons on NanoNFCorpus license claims about the queries it can evaluate, which leave out 84.5% of the 323 test queries of BEIR NFCorpus. Each query is ranked against 2,953 of the 3,633 documents of the full collection, which leaves out 18.7% of them. Within each evaluated query, 84.3210% to 99.9661% of the 2,953 documents are unjudged and count as non-relevant. Caution: All 2,953 kept documents lack the title that BEIR's evaluation puts before the text, so a system reads other input here than on the full collection.",
+ "support": {
+  "basis": "NanoBEIR is evaluated by ranking all of its own documents for each of its own queries, so a query or document of the full collection that is absent from the release is never evaluated.",
+  "candidates": "the queries of the release; for each of them, every document of the release",
+  "structural": true
+ },
+ "task": "query_level",
+ "tool_version": "0.0.2",
+ "universe": {
+  "documents": 3633,
+  "fingerprint": "sha256:a1677bc3cc0962bff9cb781a2d8f0786bef99f02dd24ed254bd6c10717293791",
+  "name": "BEIR NFCorpus",
+  "pairs": 12334,
+  "queries": 323,
+  "repeated_document_ids": 0,
+  "units": 3956,
+  "version": "BeIR/nfcorpus@b5026a0e96e8a7ac4f95f482a596389289d46269, BeIR/nfcorpus-qrels@a451b3b26d3ae1358f259c1a3a4dd61fcea35a65 (test)"
+ },
+ "warnings": [
+  "All 2,953 kept documents lack the title that BEIR's evaluation puts before the text, so a system reads other input here than on the full collection."
+ ]
+}

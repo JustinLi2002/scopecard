@@ -1,0 +1,26 @@
+{
+ "dataset": "NanoNFCorpus",
+ "retained": 2953,
+ "documents": 3633,
+ "top10": {
+  "union": 377,
+  "retained_share": 0.870026525198939,
+  "covers_retained": 0.1110734845919404
+ },
+ "top100": {
+  "union": 2047,
+  "retained_share": 0.8363458720078163,
+  "covers_retained": 0.5797494073823231
+ },
+ "top1000": {
+  "union": 3567,
+  "retained_share": 0.8144098682366134,
+  "covers_retained": 0.9837453437182526
+ },
+ "top10000": {
+  "union": 3633,
+  "retained_share": 0.8128268648499862,
+  "covers_retained": 1.0
+ },
+ "uniform_share": 0.8128268648499862
+}

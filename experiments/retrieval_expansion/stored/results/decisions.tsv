@@ -1,0 +1,13 @@
+min_gain	decided_on	reference	ordered_pairs	switch_on_both	switch_on_nano_only	switch_on_reference_only
+0.5	released	nano_queries_full_corpus	240	105	10	8
+0.5	released	full	240	105	10	6
+0.5	nano	nano_queries_full_corpus	240	101	6	12
+0.5	nano	full	240	100	7	11
+1	released	nano_queries_full_corpus	240	95	10	7
+1	released	full	240	95	10	8
+1	nano	nano_queries_full_corpus	240	96	7	6
+1	nano	full	240	95	8	8
+2	released	nano_queries_full_corpus	240	84	5	7
+2	released	full	240	83	6	5
+2	nano	nano_queries_full_corpus	240	79	3	12
+2	nano	full	240	78	4	10

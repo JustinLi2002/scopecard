@@ -1,0 +1,16 @@
+system	source	msmarco	nq	hotpotqa	fever	where
+mpnet	model card	1	1	0	0	card at the pinned revision, table of training data
+e5-base	wang2022e5	1	1	0	0	Section 3.3 and Section 4 (fine-tuning on MS-MARCO passage ranking, NQ and NLI); describes version 1, the card of v2 cites it
+e5-large	wang2022e5	1	1	0	0	as e5-base
+bge-base	xiao2024cpack	0	0	0	0	no list of English fine-tuning sets in the paper (Section 4), the card or the linked training page
+bge-large	xiao2024cpack	0	0	0	0	as bge-base
+bge-m3	chen2024m3	1	1	1	0	Section 3.1, labelled English data
+mxbai-large	lee2024mxbai	1	0	0	0	the announcement: no training data from MTEB except MS MARCO
+gte-base	zhang2024mgte	1	1	1	1	Appendix B.2 (training sets only)
+gte-large	zhang2024mgte	1	1	1	1	as gte-base
+nomic	nussbaum2025nomic	1	1	1	1	Section 4.2.4 (training sets released by BEIR); describes version 1
+arctic-l	yu2024arctic, merrick2024arctic	0	1	1	1	Arctic-Embed 2.0 uses the English fine-tuning data of 1.0, listed in Section 3.4 of that paper, plus MIRACL
+qwen3-0.6b	zhang2025qwen3	1	1	1	0	Table 6, labelled data
+qwen3-4b	zhang2025qwen3	1	1	1	0	as qwen3-0.6b
+qwen3-8b	zhang2025qwen3	1	1	1	0	as qwen3-0.6b
+e5-mistral	wang2024e5mistral	1	1	1	1	Appendix A (training sets only)

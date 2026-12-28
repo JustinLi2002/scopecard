@@ -1,0 +1,203 @@
+{
+ "benchmark": {
+  "documents": 6045,
+  "files_sha256": {
+   "corpus/train-00000-of-00001.parquet": "fef96954e4a6f504b344e00d3e2da9b2cc4ae2df9fcfe9fe92ad03b2138ba6bc",
+   "qrels/train-00000-of-00001.parquet": "139921c4abadda2183102080fd3070228871b60a31e8d45303331d4210f0e573",
+   "queries/train-00000-of-00001.parquet": "7cdf62ac0270cafbc3ae927c731c9b366ef3bf6718ee4ccfd38685753ec42585"
+  },
+  "judgments": 1158,
+  "name": "NanoDBPedia",
+  "queries": 50,
+  "source": {
+   "full": "BeIR/dbpedia-entity@6029bd92b4a912ce92b2b0972999e297f76dbcbc",
+   "judgments": "BeIR/dbpedia-entity-qrels@c81f61ac54bbd5f162f9dc6ad36e236e2aeb8d82",
+   "release": "zeta-alpha-ai/NanoDBPedia@438f1c25129f05db6238699b5afdc9c6b58d2096",
+   "split": "test"
+  }
+ },
+ "comparison": null,
+ "counted": "the 400 test queries of BEIR DBpedia",
+ "depth_profile": {
+  "by_depth": [
+   {
+    "depth_from": 1,
+    "depth_to": 1,
+    "excluded_share": 0.875,
+    "units": 16
+   },
+   {
+    "depth_from": 2,
+    "depth_to": 2,
+    "excluded_share": 0.842105,
+    "units": 19
+   },
+   {
+    "depth_from": 3,
+    "depth_to": 4,
+    "excluded_share": 0.914894,
+    "units": 47
+   },
+   {
+    "depth_from": 5,
+    "depth_to": 9,
+    "excluded_share": 0.87931,
+    "units": 58
+   },
+   {
+    "depth_from": 10,
+    "depth_to": 19,
+    "excluded_share": 0.875,
+    "units": 80
+   },
+   {
+    "depth_from": 20,
+    "depth_to": 49,
+    "excluded_share": 0.857143,
+    "units": 126
+   },
+   {
+    "depth_from": 50,
+    "depth_to": 99,
+    "excluded_share": 0.806452,
+    "units": 31
+   },
+   {
+    "depth_from": 100,
+    "depth_to": null,
+    "excluded_share": 1.0,
+    "units": 23
+   }
+  ],
+  "excluded_depth_quantiles": {
+   "10": 3.0,
+   "25": 5.0,
+   "50": 16.0,
+   "75": 35.75,
+   "90": 60.1
+  },
+  "included_depth_quantiles": {
+   "10": 3.8,
+   "25": 7.25,
+   "50": 18.0,
+   "75": 34.5,
+   "90": 52.1
+  }
+ },
+ "derived_scope": null,
+ "exclusion": {
+  "W": 0.875,
+  "documents": {
+   "W": 0.998696,
+   "excluded": 4629877,
+   "included": 6045,
+   "units": 4635922
+  },
+  "excluded": 350,
+  "included": 50,
+  "per_query": {
+   "W_bar": 0.998701,
+   "W_q": {
+    "max": 0.998714,
+    "median": 0.9987,
+    "min": 0.998696
+   },
+   "protocol": "ranking of the full collection for a query of the release: its candidates are the documents not judged relevant for it, without one that has the query's own id, which BEIR's evaluation never returns",
+   "queries": 50,
+   "queries_without_candidates": 0,
+   "queries_without_excluded": 0,
+   "queries_without_kept": 0
+  },
+  "units": 400,
+  "within_query": {
+   "by_grade": {
+    "1": 1158
+   },
+   "corpus_size": 6045,
+   "evaluated_queries": 50,
+   "judged_per_query": {
+    "max": 81.0,
+    "median": 18.0,
+    "min": 1.0
+   },
+   "judgments": 1158,
+   "relevant_grade": 1,
+   "relevant_per_query": {
+    "max": 81.0,
+    "median": 18.0,
+    "min": 1.0
+   },
+   "unjudged_share": {
+    "max": 0.999835,
+    "median": 0.997022,
+    "min": 0.9866
+   }
+  }
+ },
+ "hygiene": {
+  "judgments": {
+   "queries_equal": 50,
+   "relevant_left_out": 0,
+   "relevant_not_in_full": 0
+  },
+  "shared_ids": {
+   "document_in_release": 0,
+   "judged_relevant": 0,
+   "judged_relevant_kept": 0,
+   "queries_kept": 0,
+   "queries_of_full": 0,
+   "same_text": 0
+  },
+  "texts": {
+   "characters_corrected": 0,
+   "documents": 6045,
+   "equal": 0,
+   "other": 0,
+   "queries": 50,
+   "queries_equal": 50,
+   "title_left_out": 6045,
+   "with_title_in_full": 6045
+  }
+ },
+ "inputs": {},
+ "mapping": {
+  "ambiguous_ids": 0,
+  "ambiguous_triples": 0,
+  "mapped_ids": 6095,
+  "matched_triples": 0,
+  "merged_examples": {},
+  "merged_ids": 0,
+  "release_ids": 6095,
+  "release_triples": 0,
+  "route": "direct",
+  "unmapped_examples": [],
+  "unmapped_ids": 0,
+  "unmatched_examples": [],
+  "unmatched_triples": 0
+ },
+ "notes": "Universe = the evaluation queries of the full collection with at least one document judged relevant, and all its documents. Release = the queries and documents of NanoBEIR. Two excluded shares are given: W for the queries, and one for the documents (exclusion.documents.W). The candidates of a query are the documents not judged relevant for it, without one that has the query's own id, which BEIR's evaluation never returns. The depth of a query is its number of documents judged relevant. NanoBEIR is scored with top-k metrics such as nDCG@10, which are not linear in the candidate mix, so no break-even is given for a difference measured on it. Its author describes the selection as 50 random queries per collection and up to 200 negatives per query, found with BM25 and gte-large (Câmara 2024). This audit does not check that.",
+ "rule_check": null,
+ "rule_diagnosis": null,
+ "schema": "scopecard/0.3",
+ "scope_statement": "Comparisons on NanoDBPedia license claims about the queries it can evaluate, which leave out 87.5% of the 400 test queries of BEIR DBpedia. Each query is ranked against 6,045 of the 4,635,922 documents of the full collection, which leaves out 99.9% of them. Within each evaluated query, 98.6600% to 99.9835% of the 6,045 documents are unjudged and count as non-relevant. Caution: All 6,045 kept documents lack the title that BEIR's evaluation puts before the text, so a system reads other input here than on the full collection.",
+ "support": {
+  "basis": "NanoBEIR is evaluated by ranking all of its own documents for each of its own queries, so a query or document of the full collection that is absent from the release is never evaluated.",
+  "candidates": "the queries of the release; for each of them, every document of the release",
+  "structural": true
+ },
+ "task": "query_level",
+ "tool_version": "0.0.2",
+ "universe": {
+  "documents": 4635922,
+  "fingerprint": "sha256:f2e42bc6285bd288663ee6b3d797b0f77bfc5583eaed9a30491c80deadfc03e8",
+  "name": "BEIR DBpedia",
+  "pairs": 15286,
+  "queries": 400,
+  "repeated_document_ids": 0,
+  "units": 4636322,
+  "version": "BeIR/dbpedia-entity@6029bd92b4a912ce92b2b0972999e297f76dbcbc, BeIR/dbpedia-entity-qrels@c81f61ac54bbd5f162f9dc6ad36e236e2aeb8d82 (test)"
+ },
+ "warnings": [
+  "All 6,045 kept documents lack the title that BEIR's evaluation puts before the text, so a system reads other input here than on the full collection."
+ ]
+}
